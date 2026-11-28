@@ -1,11 +1,11 @@
 {
-  "version": "0.24.124",
-  "pub_date": "2026-11-28T19:56:50Z",
-  "notes": "Fix Continue after an interrupted video recovery: a preflight failure could leave an empty attempt between the latest retry and previously rendered sections, making the saved take unreachable. Continue now finds the newest existing review from earlier attempts of the same job.\r\n\r\nA newer incomplete review still requires validation; it is not silently skipped in favor of an older take. Unrelated, malformed, current and future attempt names do not select recovery data. Saved sections remain unchanged.\r\n\r\nValidation: 17 focused native video-service tests, including owned-file attempt-chain regressions; 14 source/CPU recovery checks. Signed-package, isolated UI and main-install acceptance are recorded separately for this build. No new GPU recovery or rendering-speed claim.\r\n\r\nSource commit: 7592694ae510afad85d8b69b588bd6cc26c7b17b\r\n",
+  "version": "0.24.125",
+  "pub_date": "2026-11-28T20:14:14Z",
+  "notes": "Fix music-video prompts losing requested vocals when instrumental describes the accompaniment. For example, a woman singing over an instrumental rock palette now keeps the vocal performance instead of becoming instrumental-only.\r\n\r\nExplicit no-vocal and instrumental-only requests retain priority. Vocal chops and a singer merely dancing in an instrumental video do not automatically request singing.\r\n\r\nValidation: 19 focused native video-service tests, including 16 vocal/instrumental prompt cases; 14 source/CPU recovery checks. Signed-package and installed UI/data checks are recorded separately for this build. No new song generation, listening acceptance or GPU speedup is claimed.\r\n\r\nSource commit: c86aefa7b7937285d99c4d3f4dda623d9d7b8a45\r\n",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OHNnZ3laQnBSdTBySnJiU2k1QjZBd0FJMlp3WmVzQ0t2R1h0S3NaZFJHVkJoNlpGQ2l3N1NnQU9SL0loUm9xdTRtNkZpSytveGhIcllaVmREU1pqWkE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODk1Njg1CWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjEyNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xMjQKeE9DbDVpWVVIcEZoblJCS01sN3cvb0U1RmFJRWYvZUVXVTU3bFRnN1YrSXRzeEJIdEZDQlhvUkRpckhyU0RVWFJ1THhMMW5ianB4aUU5OTJ4dGVsQmc9PQo=",
-      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.124/Cale-AI-Workbench-light-Setup.exe"
+      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.125/Cale-AI-Workbench-light-Setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OHBqZWRnYW5Vazk3ZDMxUXZRRjFldll2RzZ4ZDhVdUxFYVR0VUtrajR6MFJseG83OFA0ZU05RjhRNEtoMVN3NDJMZFJMVHFaQ1pYNzM3UG12NTBRS0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODk2NzIyCWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjEyNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xMjUKZllwaGc4S0R5SytIcld4WmR6MkowaXpuRG1paGdEUG1HY2kwNDhtSCtTWnI0cDBUbEoxT0pQUEF3RnMvS1duYUpXL2k2MGhXNkw0ZStmdVhFRjJHREE9PQo="
     }
   }
 }
