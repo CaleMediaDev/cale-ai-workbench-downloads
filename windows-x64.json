@@ -1,11 +1,11 @@
 {
-  "version": "0.24.159",
-  "pub_date": "2026-11-29T11:43:56Z",
-  "notes": "## Faster retries for Video Studio reference pictures\r\n\r\nVideo Studio can reuse a generated reference picture when its description, seed, canvas, models and local runtime match. Changing only one shot lets the other matching shots reuse their original pixels. The bounded on-device cache respects the 2 GiB disk reserve.\r\n\r\nChat also reuses its local HTTP opener for sequential work. Event-invitation prompts that already supply the necessary facts can skip optional memory lookup. Requests for saved event details still use recall.\r\n\r\nRelease source commit `d266c4617bfe40a5a380cd94d30ba79b9be3eb2b`.\r\n",
+  "version": "0.24.160",
+  "pub_date": "2026-11-29T12:08:01Z",
+  "notes": "Automatic local Chat can use the verified Qwen 9B model for a format-constrained revision when it is already loaded. Ordinary conversation keeps the fast model.\r\n",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OG0xZnF1R1RmZ1B1T0xqSFZ5amxTMWtmQjdnay8rZGoyeTMyVDg5R0EzRWJWOFVtYXJYNnVRU01RNXR1ZUhTT3BUSlVGcTdrVG9BUGpXZG1SMk1vOFFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTUyNTQ5CWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE1OV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNTkKY1NiUDFFSVZPSGpBMW1teWNIRzdOL3BOb0FkbW1TUHp5d09rNDJUNkUyeE1rUy9YVmpnMTRiMFFaQ2hvYTFNYjdtS2VyTTVvVjJncWFjSndxZWlSQ0E9PQo=",
-      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.159/Cale-AI-Workbench-light-Setup.exe"
+      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.160/Cale-AI-Workbench-light-Setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OHVabmdrZzVjaEtwejFETFBMeVYwN3JSN01SY1J0dUZiUHN1WDMvRS9CYXpZRk1vKzFva1F1RDJVanlhQkVoQ0JtaVBFY1FhTVFTV3ZpUC82UDFPbEFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTU0MDIyCWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE2MF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNjAKY3NWVVNtbjRhVjlrZSs2b1VSQVNvNlhWZWxzVmFPazZjQXFpeEg4RGhUTFRTLzEvdnpNS2E5TmxwWGs1Z3pUN0J2VXNQdjRldFVPNXVMZHNYV3p5Qmc9PQo="
     }
   }
 }
