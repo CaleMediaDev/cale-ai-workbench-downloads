@@ -1,11 +1,11 @@
 {
-  "version": "0.24.174",
-  "pub_date": "2026-11-29T18:18:14Z",
-  "notes": "Music videos now recognize requests to change scenes or hold one shot. The singer reference keeps location details and omits vocal articulation instructions for resting poses.\n\nChat reads fallback publishers concurrently after a rejected first source, recognizes additional publisher dates, and shows how many sources it read when a search was partial.\n\nBuilt from source commit 489a92e. The signed Windows installer and version signature were verified. Packaged scene-planner checks cover a rooftop cutaway and an explicitly continuous shot.\r\n",
+  "version": "0.24.175",
+  "pub_date": "2026-11-29T18:27:29Z",
+  "notes": "Video Studio uses less disk space to save recovery information for multi-section drafts. A one-minute draft with fifteen sections wrote 36,761 bytes of checkpoint data, down from 73,956 bytes. Its exported video matched the previous version byte for byte.\r\n\r\nIf a draft is interrupted while restoring earlier sections, Continue retains the remaining sections and their verified audio. The previous worker could also restore all fifteen sections from a new checkpoint. A five-minute sequencing test passed with two interrupted restore attempts covered separately.\r\n\r\nSource commit [6888436](https://github.com/CaleMediaDev/cale-ai-workbench/commit/6888436cf6e4c5c64b776da7f5f2ffa18b43d5c4).\r\n",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OG5HZTBJMWV5aEcrWE5MRUtOOXhQcjRBVXJ6eUdVVittS21ocis2d0dRTWdrYmsvbUhXRFJjYjB0aTZVT1NrUHBMNUQyWGk1RG0wTkthZXV5bXU0end3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTc2MTY4CWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE3NF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNzQKWlh0d2ttYlUyUE1ZQUc5V3RPWEpRb3I2TkFkRDdjZzkwMXFoUVhQT2gwbXNEQU1lRC9zcHR6Qld1QlFDTzliNUtuRlJlOEF0OG5mdW5zWStzd1ROQnc9PQo=",
-      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.174/Cale-AI-Workbench-light-Setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OHBGcTNjS29LbERXUTh6VnBpOXgxaE55TWZ0d0VWTFJJRWE0eTVOb3llK2pnTUo2VU1SWkxOUktwNnRZNjVLQ09ld3pUYUtpbmFpdTRvUTFBZDhHV2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTc2Nzc1CWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE3NV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNzUKWW0zdExLWmRpSzI3NVJrQlQwb01NWFl2RjdKVDlkb0d3TC81eXBkSEpPdXZqVjRSOHFnSGsyWC9ubDcwb3JDenp5WTdtSlVJR3hQQTJpT0hsOW05Qmc9PQo=",
+      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.175/Cale-AI-Workbench-light-Setup.exe"
     }
   }
 }
