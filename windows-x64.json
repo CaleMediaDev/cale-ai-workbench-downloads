@@ -1,11 +1,11 @@
 {
-  "version": "0.24.136",
-  "pub_date": "2026-11-29T03:57:12Z",
-  "notes": "Video Studio now selects CUDA 13 and the Pruna decoder for new Standard videos when you choose to keep a recording. It uses the original renderer if the optional components are unavailable. Single-shot singing exports skip a temporary video copy. Video length estimates account for the selected renderer.\n\nChat now yields a retained model when another task requests the GPU during validation. Local recall avoids a redundant scan of saved notes. Studio setup resumes partial downloads, assembles multipart models as pieces arrive, and respects the 2 GiB free-space reserve.\n\nSource commit 1ebc0b4ca352c841db7429f0f16b955728ef7a09. The signed Windows installer and its embedded video workers were verified. The Studio recording selection passed a browser submission check. Main-install upgrade verification is pending.\r\n",
+  "version": "0.24.137",
+  "pub_date": "2026-11-29T04:30:09Z",
+  "notes": "Music videos made from an existing recording now retain scenery when the request excludes performers. Cale understands formatted shot plans and keeps performer directions out of fixed-camera scenery shots. Video Studio prepares only the vocal track needed for singer synchronization and records separate soundtrack and rendering times. Original recording progress now distinguishes preparing a recording from writing a song.\n\nSource commit d6b723f on the Workbench development branch. The installed render speed for this release has yet to be measured.\r\n",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.136/Cale-AI-Workbench-light-Setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OHJWK2EyUG1ZeFExRFBLQzdlMEZWUHR0R2h1T29hUHB3Z05Pc2lEWXhManlnam5GTmwvcUQ5em1OV2h0NVJuKy84Z3RmOFdtbWRzV2tmV2JHb0hqNmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTI0NDcxCWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjEzNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xMzYKRmUzWllyYnlzL0RYOGd0SFNEZlM2SkYwWHJsZEUxczJCV0tJMm5lT0h6SDBLWFIrN3BReWFjNVZmajNUUkcrS0pOQXJJbHFWVTBzZnkwRzRoNXVMREE9PQo="
+      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.137/Cale-AI-Workbench-light-Setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OGkyQXI2TGlqNzBSU2ZlZWpudWhETVJDY2pIVEo5WDl6cEo1QUduWk5wUTU5UjRHTERtSllIRVpBeVZuOEU1L3lEYUgwcTY5STdrYWd3YzFJeDd5L2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTI2NTIwCWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjEzN194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xMzcKbkExU2pPOGZuaFIrODhXek5jaTNqc2VDaDdnd1VaY2g3QU1QTDA0ZTE0YXQ1WW8wdmJDMzQrZWNyNHBNVjIwUk5GMSs3bXA1d2xnVjdGT054NGVYREE9PQo="
     }
   }
 }
