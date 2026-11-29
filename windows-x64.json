@@ -1,11 +1,11 @@
 {
-  "version": "0.24.152",
-  "pub_date": "2026-11-29T10:08:25Z",
-  "notes": "New Chat conversations can answer signed integer arithmetic directly on this PC. For example, 5345 × 4534 now returns 24,234,230.\r\n",
+  "version": "0.24.153",
+  "pub_date": "2026-11-29T10:17:15Z",
+  "notes": "## Put the singer's facial reference on the singer\n\nWhen a music video opens on an object and then cuts to the singer, C.A.L.E. now applies the saved performer's appearance and vocal directions to the singer's shot. A speaker on a rug can keep its own camera angle and setting. An uploaded opening photo still applies to the opening shot.\n\nThe previous Windows worker assigned the singer's reference to the loudspeaker. The corrected source passed the performance planning, saved performer, uploaded image, timing, and reference-photo tests.\n\nRelease source commit `9f023d1e9a754b682c29e0d83ec2d97683d10d09`.",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.152/Cale-AI-Workbench-light-Setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OHB2NG90eHA4V3lrY2xaZEdmVUxKNC80M0h3ZVVsUmpVQ2tNcEpnQkR0WThhKzZGamhWOFJxMTJGSWhYVnRkTi9GWFhQdFYwazlldEFjOENXendnUHdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQ2ODQ1CWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE1Ml94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNTIKcUpIWWdGN0MraVZaa2ExS1luSmxBUnZ6alJQVExqT1F1RFFSM3ZJVEJibDNDYnpMTG81VU1FNnBFbEI4Ujd1bURUcnBxRWhKT2pJb0ZPb0NiZHdHQUE9PQo="
+      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.153/Cale-AI-Workbench-light-Setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OHZBOTk3R1l1SE5VbThmaGNORTRTWFQwSGM5cC9YS2czYk8vY3BqSDhOYVI2ZFdONndGVGZ6RHE0WG5kL05HYmlBMGh0Qk91MHExcjhvQzlaMFBlK3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQ3MzY5CWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE1M194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNTMKUEY0d1MrdzFkTjJlaTM3MHUrT1VtUHZhZDEzMjJjVWQrZm9pZjBJbjZqT0JTMWQ5UUphUng0MDM5WnQzbVNCTTVRaU1WUkZoS1BlVXNJa2htNHZrRFE9PQo="
     }
   }
 }
