@@ -1,11 +1,11 @@
 {
-  "version": "0.24.146",
-  "pub_date": "2026-11-29T08:48:19Z",
-  "notes": "Cale AI Workbench 0.24.146 for Windows\n\nMusic videos using an existing recording keep the driver's visual description when planning a return shot. Cale removes recording-selection and Recent clips instructions from supported shot descriptions and saves the visual casting choices with the completed video.\n\nSource commit 1e94ff2. A six-second development render produced 144 frames with a driver, drummer and returning driver and preserved the approved audio. This test used a supplied cast. Installed Chat acceptance is tracked separately.\r\n",
+  "version": "0.24.147",
+  "pub_date": "2026-11-29T09:01:51Z",
+  "notes": "## Beat-driven speaker videos\n\nAsk for a techno song with female vocals and a video of a speaker bumping. After you approve the song, Video Studio can render a continuous shot of the speaker and drive its cone from the bass in that recording. The camera holds its position and the approved audio goes directly into the finished video.\n\nPreviously, choosing a single shot could bypass the speaker animation and send the request to the slower film renderer. The dedicated speaker shot runs locally without loading a diffusion model. Scenes with performers, supplied images or camera directions such as cutting to the drummer retain their own rendering paths.\n\nOn the developer's RTX 3060 PC, the video worker turned an existing one-minute song into a 24 fps, 864 × 1536 video in 24–26 seconds. This measures picture rendering, audio attachment and verification with the song already available. The exported audio packets matched the recording, and the cone's strongest measured correlation with bass energy was at a zero-frame offset.\n\nRelease source commit `dcb806fece158a426fcef26cad30baa2f1544310`.\n",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.146/Cale-AI-Workbench-light-Setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OHYwSWJheFNDSFFWMU5ObDArV3lBdHdZMkdkc2JpQ0ZuV3NHN1psdmpXK3JCQ01udThRQy8wTDZZcGFFRGhMN2szak01QjhEK0JDUFhFY3R0U0NxMHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQyMDM2CWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE0Nl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNDYKOWx0SitQd0o5YjJkRXhxRTI0NVRHbyt4cTREYzdjSHNGeHBMR3ZXZTZyN2hMQktHSk9XNExReWJDcnkwN2hpWUhWNU1BSjdocldKeUtBZU0vbjl2QUE9PQo="
+      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.147/Cale-AI-Workbench-light-Setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OHJGTjhYanJZNi9rL1NTbnU4RlcxWi9ydXljdEk5a1czSHJnTXBSYXRvdG1yRmxXVlc0YThWTVVVSy9EaGhjUkMxcEpzR2JwSkRhaXgvRWplOVp5c1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQyODM4CWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE0N194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNDcKaWFZZmFCZ3hBejh1K0pjdUZZV3RmY2ovVXpOVUpubmkxa2JreTBiTGEybVF0Y3VBL28zNTJGL0Q5bDZuRnA4Y2Q1RFlpSklmcEFNRnhzcnZQL2wvQ1E9PQo="
     }
   }
 }
