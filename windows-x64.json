@@ -1,11 +1,11 @@
 {
-  "version": "0.24.142",
-  "pub_date": "2026-11-29T07:04:15Z",
-  "notes": "Cale AI Workbench 0.24.142 improves music-video shot planning and vocal timing. Dashboard shots can stay locked while a later shot pans or cuts to another performer. Instrumental openings and endings receive rest directions, and scenery-only shots omit singer guidance. Make HD reuses approved audio. Long recordings now use a single bounded-memory pass for vocal timing.\n\nSource commit b98ebd8 on development/rust-workbench-080-20261115. On a three-minute local recording the vocal analysis median decreased from 52 ms to 23 ms, with identical interval lists in eight matched trials. This measures audio analysis only.\r\n",
+  "version": "0.24.143",
+  "pub_date": "2026-11-29T07:25:19Z",
+  "notes": "Video Studio can resume a draft after recovery itself was interrupted, including when a section's audio file was still being restored. A one-minute recovery test reused all 15 saved sections and reproduced the archived picture and stereo soundtrack.\n\nMulti-section drafts now verify the optional Windows decoder once while holding the file open. In a 15-section comparison this reduced decoder verification from 13.94 seconds to 0.98 seconds. Text-only opening shots and recovered samples can also skip loading the 1.47 GB stock decoder when the optional decoder is available.\n\nChat understands the difference between a video's length and the times of its camera cuts. Music-video shot planning supports multiple explicitly timed cuts.\n\nThe release source includes the verified offline library of 26 project starters. Source commit `5a0dc91d920024a30f64542fa822ee2a7c689326`.\n",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.142/Cale-AI-Workbench-light-Setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OG41YXJUT01DQjg3dlJzbVdTSDd3ZWJSM05tNUZsb0d1SHpyQ1JMcHorVXY4UUpoZTBUQmhBUmlCVlEwZUhQbnc5VHFNR0hyTm1reDJ1TjRVS2ZOK2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTM1NzkxCWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE0Ml94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNDIKb1BOdzcyODNvL0tkN2U4WGkvbXlOL0E2VGk0eUs1WFlCR2pjREZsaExtLytWajJCcFFjN1pOWmt5NTd5WlBSNDgvN1RaOTVLN3FyaEQwOGZYM1NFQnc9PQo="
+      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.143/Cale-AI-Workbench-light-Setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OG9qQ2ppckwwVzloRjhub3A0NUQ1S0pydTJjNEJOSzZiaFBWSG5odWFBYnJpWThHK2tTT3NIVnpHK1FhaTlYam5IQ3JyZG1oQ0hrOGVhR1gvWWhXRGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTM3MDUzCWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE0M194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNDMKUnhDbU11VEZNb3hwVm54c09YRmFld3lsRTZwcXhJdGJoT1JDakhxZ0FnQ2pmVTdtaGxFZ09xVjhUV2N0MVZXWXdleG1oTTlibHlQTWlDMVU3OTBFQkE9PQo="
     }
   }
 }
