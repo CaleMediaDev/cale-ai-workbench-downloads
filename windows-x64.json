@@ -1,11 +1,11 @@
 {
-  "version": "0.24.157",
-  "pub_date": "2026-11-29T11:00:53Z",
-  "notes": "## Portrait framing for onstage singers\r\n\r\nVideo Studio gives a singer room above the head in a generated portrait stage shot when the prompt leaves the framing open. Specified close-ups and wide audience shots keep their composition. This adjustment uses the same reference generation pass.\r\n\r\nRelease source commit `33189775b5860f9214dfc5eabc13cb11578d953b`.\r\n \n0.24.157 retains the 0.24.156 calculator behavior on factorials. A correction is in the following release. This version is staged for automatic-update testing.\r\n",
+  "version": "0.24.158",
+  "pub_date": "2026-11-29T11:07:38Z",
+  "notes": "Cale calculates small factorials locally, including expressions such as 5+3! and 3!+4!. Factorials from 0! through 12! are supported in these direct calculations.\r\n",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.157/Cale-AI-Workbench-light-Setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OHNSOGxlLzRMZEtyWFNLS0VLNnhaSVZ6RmJQdVd2NVM3OXQvNW5PY3JyUWFWMFE5Z1BhclZ2YTB1ZFpmN2tQSDFjN0VUaFAvbHQrQ2dOSFZ4UnJIM2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQ5OTM0CWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE1N194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNTcKSlMzQ0o0eEZndzczOGpKeEQxUnNHeHUwaE8xYSttRzdqWkpoVkR3aG5kcWRQYk9mL2ZuVHJ5UnptU28raWRueXd5U1VoYkdaa3poWkNQSUZQSS96RGc9PQo="
+      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.158/Cale-AI-Workbench-light-Setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OGdTVlFXM3BTeEJhZ1B5UDVWcXUwbmRkdjA5b21oTnI3K0R3ZXZnWDJTQW5tdnhMTWozUW1kTzZOSE9EazJhc0JGc2JjMnkrWXFTaDVJR0hjUDZKb2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTUwNDAwCWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE1OF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNTgKSnZSTWplSnF3WktuUXVXWnFmZTJ5bFpKUFcwQkNKVG9VK21wYUk2ajkyVUdpZFJjRTIrSGxxL25pTThoK3pnQXI4a2FNcWJMZzd5WGx6aEtIVG1FQ2c9PQo="
     }
   }
 }
