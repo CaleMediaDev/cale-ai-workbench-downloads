@@ -1,11 +1,11 @@
 {
-  "version": "0.24.162",
-  "pub_date": "2026-11-29T12:50:56Z",
-  "notes": "Cale now recognizes polite follow-ups such as “Could you please rewrite it in one sentence?” as requests to revise the previous answer. When the verified local 9B writer is already loaded, it can handle these revisions. Ordinary questions keep the fast chat route.\n\nRelease source: 5629be4. Routing change: d1e20aa.\r\n",
+  "version": "0.24.163",
+  "pub_date": "2026-11-29T13:28:15Z",
+  "notes": "Video Studio now keeps two recent vocal guides per project. Switching back to either recording can skip separating the singer again. Existing cached vocals work after the upgrade. Each guide can hold up to 32 MiB of audio, and larger recordings still render normally.\r\n\r\nWith three-second rock and country excerpts, CPU vocal preparation took 38.55 and 39.74 seconds on the first pass. Returning to the same recordings took 0.87 and 0.98 seconds and restored byte-identical WAVs. These figures cover vocal preparation only.\r\n\r\nThis build also includes more precise Chat routing for writing-length follow-ups and reuses the decoded opening reference when the singer guide uses the same image.\r\n\r\nSource commit `d6b822fdfa15639ee2519cfbad747a249b43f9ce`.\r\n",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.162/Cale-AI-Workbench-light-Setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OGtGWlNsNGFvSnl5RVdNNUkvUGtDanJFbVRIMzh2T2hlb2lGVFBodUpNSEEvc3VGNmpVVm80Rzhjd2tWZlI2MW1FNUNzdDRVRW9vRzFWUmxqV0ltZlFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTU2NjAwCWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE2Ml94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNjIKMWMzbXIwZjNkYnRQVE9LRTZSc29lL1NnQytpb016WE5tb3dpZVlUcHZFRlpiVEdLRHpZNk82SXRwRHZNZlpsQnVYMkZGcjNrc2c2bThUS1VIcVRpQ2c9PQo="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OG9XWmNrNWo5RlN2dGJDdjdtUm9NeldDbVc4RlN5bU1haFIvUkx5bkdYZTJTMFhvdVpZMGFBN3BTUFgyUXlkdmhPcnpIYloyRE4zZk5WQldEeUZHelFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTU4ODMxCWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE2M194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNjMKVTFHKzZ2ZUJiOVlEWm1mY0p2dUFPd0pBZXVTam5oUEZMMEtuZWh4cU9UMTJhYmdkeXpBNzVMSFdLSHplcGJlazFPWHUyQnFHZHd6WGFMQlFVWUlQQnc9PQo=",
+      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.163/Cale-AI-Workbench-light-Setup.exe"
     }
   }
 }
