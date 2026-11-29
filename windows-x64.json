@@ -1,11 +1,11 @@
 {
-  "version": "0.24.143",
-  "pub_date": "2026-11-29T07:25:19Z",
-  "notes": "Video Studio can resume a draft after recovery itself was interrupted, including when a section's audio file was still being restored. A one-minute recovery test reused all 15 saved sections and reproduced the archived picture and stereo soundtrack.\n\nMulti-section drafts now verify the optional Windows decoder once while holding the file open. In a 15-section comparison this reduced decoder verification from 13.94 seconds to 0.98 seconds. Text-only opening shots and recovered samples can also skip loading the 1.47 GB stock decoder when the optional decoder is available.\n\nChat understands the difference between a video's length and the times of its camera cuts. Music-video shot planning supports multiple explicitly timed cuts.\n\nThe release source includes the verified offline library of 26 project starters. Source commit `5a0dc91d920024a30f64542fa822ee2a7c689326`.\n",
+  "version": "0.24.144",
+  "pub_date": "2026-11-29T08:01:22Z",
+  "notes": "Cale now keeps the driver’s reference when a music video cuts away and returns. Cut instructions accept spelled-out times from one through ten, and Chat understands fractional minutes such as a 1.5-minute video. The video worker records face checks through the final section of long performances.\n\nRecording uploads prepare both audio outputs in one pass and preserve the selected AAC track in mixed-codec recordings. Saved drafts can recover missing or altered section audio from a verified copy.\n\nA six-second RTX 3060 development render returned to the original driver on frame 96 after cutting to the drummer on frame 48. Its soundtrack matched the selected six-second excerpt. Native Chat duration and queue tests passed. Full installation and Chat-to-gallery verification are tracked separately.\n\nRelease source 9c2ec60.\r\n",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.143/Cale-AI-Workbench-light-Setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OG9qQ2ppckwwVzloRjhub3A0NUQ1S0pydTJjNEJOSzZiaFBWSG5odWFBYnJpWThHK2tTT3NIVnpHK1FhaTlYam5IQ3JyZG1oQ0hrOGVhR1gvWWhXRGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTM3MDUzCWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE0M194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNDMKUnhDbU11VEZNb3hwVm54c09YRmFld3lsRTZwcXhJdGJoT1JDakhxZ0FnQ2pmVTdtaGxFZ09xVjhUV2N0MVZXWXdleG1oTTlibHlQTWlDMVU3OTBFQkE9PQo="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OGcxSjBTSVhLU2FSWnp4SmVpNjR2SE9SOWZ4K0JHbGp5clI0YUVNQ0NWcW53NzJab2FXQXpDUDNpRTVtaGJHSDNFMUpZdW9yUndTQm51NUZ6N0p2Ync4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTM5MjAzCWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE0NF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNDQKR2QxZ3NCdW5Qa3B3RFFtczlDR0JTWXFHNzlqQjF3Z0tVRTRjeTBFZmo4bklJZEM1Yml5U2lXK05sQndkSEZUei9QQ1BJVE5sNFk2N3p2elA0bDVVQ0E9PQo=",
+      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.144/Cale-AI-Workbench-light-Setup.exe"
     }
   }
 }
