@@ -1,11 +1,11 @@
 {
-  "version": "0.24.171",
-  "pub_date": "2026-11-29T16:58:19Z",
-  "notes": "Cale can follow a driver through instrumental breaks, cut to requested scenery, and return to the opening shot with the original driver and setting. Night-driving cutaways preserve the location and lighting. When two vocal lines share a shot, sustained gaps now get explicit resting-mouth direction.\n\nSource revision 50711bb. Seven video source test programs passed. Rendered mouth motion still depends on the video model.\r\n",
+  "version": "0.24.172",
+  "pub_date": "2026-11-29T17:21:23Z",
+  "notes": "A speaker animated to a song can now follow stereo bass even when the left and right channels have opposite polarity. With the same four-second recording, the old photo stayed still and the updated photo moved on all eight kicks. Both exports kept all 189 approved audio packets and their timing.\n\nVideo Studio also recognizes requests such as “Make the speaker bump to my song” and “Animate the speaker in this photo to the beat.” In four tests on an RTX 3060 PC, rendering and verifying a one-minute text-directed speaker animation took 33–35 seconds with the new frame scheduling and 40–42 seconds before. Timing starts after audio approval.\n\nDocumentary maps recognize common U.S. and U.K. names. The scene planner respects shot lengths between timestamped edits and carries requested night lighting into highway and skyline shots.\n\nSource commit [b39d577](https://github.com/CaleMediaDev/cale-ai-workbench/commit/b39d57752b6c7bb1b342a7cebec0d90209fef08b).\r\n",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.171/Cale-AI-Workbench-light-Setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OG42cDhnOU5uUWxpOUVoaWdyOEU1ZGc1alNtZTYrRnh0T3VzbE5vdjBtNHJiWkRNaGExSmRzOUZndXRVdnQ2VzVZMDh0NVI2SmZQblBmZHhPQ3ZzS1FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTcxNDMxCWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE3MV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNzEKV3h1KzA2ZytaZy9hbG4rUWN3THVDQjRWNlVyTG1TaSs5V3JoV0tKakRKemV3TTJrZEh3VjJMRnpSNUs4ZmNXNXFwL2JPQXVqdmc3RU5jbnV4aHE4Q2c9PQo="
+      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.172/Cale-AI-Workbench-light-Setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OHFoNFJ6enlCMXhNUHc2dTgwMTQ3b1B0aDc1L3lHWW83b2dUWVlsQ2ZrT0txcktydWxQVmQxOHpwOW1xVGYzTWpzZzd4V2pSbHp6UlNiQWJ2ZUE1UkFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTcyODE5CWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE3Ml94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNzIKVithbllwczRzZStrZ3l6TXF6dmU5VkU1c1dMaG5ZcUpWRjZvUDg3RzRiMWZxSmF1a1ZRVUh2R09ieVJkejVvQ3J1V2g0cENaeVdJZ2IxeUlSQ3VERHc9PQo="
     }
   }
 }
