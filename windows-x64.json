@@ -1,11 +1,11 @@
 {
-  "version": "0.24.149",
-  "pub_date": "2026-11-29T09:31:31Z",
-  "notes": "## Faster music videos with an offscreen singer\n\nWhen the video should show a single speaker bumping to a recording, Cale now recognizes that choice while preparing the audio. It can skip both casting a visible performer and isolating a separate vocal track for lip sync. The cone follows the bass in the recording. The approved audio goes into the export unchanged.\n\nThe same visual decision is saved with newly reviewed songs. A scene with a singer next to a speaker, or a cut back to a performer, keeps its regular casting and vocal-timing path. Resuming a saved performance preserves its existing cast.\n\nRelease source commit `ebb93f80a39ce22a26277f524a8411dcb97f46ac`. FFmpeg checks verified both audio-review and original-recording preparation and matched the original AAC packets.\n",
+  "version": "0.24.150",
+  "pub_date": "2026-11-29T09:42:50Z",
+  "notes": "Cale AI Workbench 0.24.150 for Windows\n\nFor music videos that explicitly open on a dashcam view of a driver and cut back to that driver, Cale carries the requested cast into the return shot. This avoids an extra model planning call on that route. Point-of-view shots and explicit offscreen performers still use their existing planning path.\n\nSource validation used the recording and request from the previously miscast six-second video. The prepared excerpt matched the approved AAC audio and selected the blonde driver in a denim jacket.\r\n",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OGllcnlOK1RyZHdKd0pFWm51UHNIY01XVjhOZDlkK1RoelRVNWd5L282TCtKbW42b1J2ODJJckV2Sm9Na2tkbFhXNThLQnlDVXNsVWJtL2FNdk1QQUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQ0MjUxCWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE0OV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNDkKcjJyNXE0cXN4MHVxcnBGR2h3Y0tCcklmejFqdVBTUlcrazRBZlNSZ3Vrdm9DeVZvT1A1aUw4bEZOWWJlWDMrMjVtejZrM1luRDBKR296NzhaTkduQ1E9PQo=",
-      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.149/Cale-AI-Workbench-light-Setup.exe"
+      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.150/Cale-AI-Workbench-light-Setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OHBhZTA1QjlmeFFNV3QzallXbTByZW1WOG5iUFU1VU1pWm1HVm1mbDBIQllqT2VDTjV6dmJIM1MxbkJMVWRDKzdBZG5NNTc0Vm13UU5ueXhHVUlRZndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQ1MzA3CWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE1MF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNTAKVzdoVkhBaHhtRTBnU1ozTitwM0YyZk9SMWJER04wenZSSlhPWjkvdG15Ris5SW52M1l0YkIySlExdnBZN1R0a3B3RWhKUk8vMGZ0ZC9ISDVoclZWQXc9PQo="
     }
   }
 }
