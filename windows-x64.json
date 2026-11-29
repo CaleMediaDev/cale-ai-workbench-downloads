@@ -1,11 +1,11 @@
 {
-  "version": "0.24.167",
-  "pub_date": "2026-11-29T15:15:53Z",
-  "notes": "Extend Clip now preserves the source clip’s video runtime and decoder settings, reports which ones were used, and verifies the complete picture frame count before saving the result. Progress updates once per section and the render receipt records time spent at each stage.\n\nSource commit 79c1f2a. The mixed-frame-rate regression preserved the approved soundtrack and rejected a clip missing its final frame.\r\n",
+  "version": "0.24.168",
+  "pub_date": "2026-11-29T15:42:58Z",
+  "notes": "Extend Clip uses less memory when reading a saved video's last nine frames. On a Windows phone-video test, median peak memory growth in the Python reader fell from 191 MiB to 43 MiB. Both versions supplied identical frames to the renderer.\r\n\r\nWhen two windows save draft recovery at the same time, Workbench now retries a brief Windows sharing conflict for up to 750 milliseconds. A persistent conflict preserves the earlier recovery file.\r\n\r\nSource commit `205a9a6ea5098822a101130b0651caf7c4ffc79c`.\r\n",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OGpUTHZhQzJSQmVaRWhXdE16WnVycytWTzZVU3RjVjNKT1orZjVqWGJMMnR2THJ6SEhFVVA5WmVxalFhWG1ETktYc3Mrc1MvYnhDQUUrQTdXVW9SMkFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTY1MjQxCWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE2N194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNjcKS0o4ZnQyNEpMb0RLaXN5Rmg2M3ZKaFRhNS9kYzZJME1DYU1LamhyajV3eTVaRXdaV3lReUdYbDF4Y2UrRGZSZzdwdWxrWGUyTktXV2xlb1dGaFlxREE9PQo=",
-      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.167/Cale-AI-Workbench-light-Setup.exe"
+      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.168/Cale-AI-Workbench-light-Setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OGlPNDhLeXo0NlZ1dUY5UVMxOGh3a0hIMXhySVhzZUtYWEZkVGo5dTZ5N1dJMHZERlZLc1k0aTJ6YlVnV3I2SjdWaXVSQW50SWJPUi9qc1g4K3MzbEFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTY2OTExCWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE2OF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNjgKalEyL2hmNWtUb1JCVXBKaGpBU0JsLzF3Ny9ZdnZnTkFySnBjamdXZzMzV1BOQktwOWU2NnozKzdCMGl4WWxCM2t2YlhSaUdESUhkNUZ5T1YyT3puQ0E9PQo="
     }
   }
 }
