@@ -1,11 +1,11 @@
 {
-  "version": "0.24.161",
-  "pub_date": "2026-11-29T12:23:09Z",
-  "notes": "## Video Studio uses less temporary storage at camera cuts\n\nWhen a music video cuts away to a new shot, Workbench now skips writing nine full-resolution frames that the renderer would never read. It still saves the frames that the next shot uses for motion continuity and the frames needed to recover an interrupted singer performance.\n\nThis update keeps the existing HD sampling and vocal timing settings.\n\nOn an RTX 3060, the same five-second country music video went from two extra files totaling 77,414,656 bytes to zero. All 120 frames matched the previous gallery export. The checks for continuing long shots and restoring interrupted sections passed.\n\nVersion preparation commit `1bef06a3b5c8cd327c066b70002423a34c1f7791`. The packaged lip-sync worker also includes `bf0c441`, which avoids a temporary frame copy during export. Four exports of the same five-second singing clip produced identical MP4 files.\n",
+  "version": "0.24.162",
+  "pub_date": "2026-11-29T12:50:56Z",
+  "notes": "Cale now recognizes polite follow-ups such as “Could you please rewrite it in one sentence?” as requests to revise the previous answer. When the verified local 9B writer is already loaded, it can handle these revisions. Ordinary questions keep the fast chat route.\n\nRelease source: 5629be4. Routing change: d1e20aa.\r\n",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OG45SGVtY3ZBblBWNGxmUG1qOU1GUkU1dTR0WWJ6VHdqMWRiQ1ZmckdGY3VUVWMvSXkzWVJKRWpHVTZsRGJ5UWducEp0UWovU2pibW1JSlBIY0JYeWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTU0ODkyCWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE2MV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNjEKSm5yUWg4MUVGSzM2NEwvdzU1NnFsaXNqM1AySEtGSlJtdkNjemgycDZsSjJTbmhQb0YvQ3JOSGFXN2Y5b2piS2Q2bVFlcEh4S2xvc0VGUEVmdDNiQVE9PQo=",
-      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.161/Cale-AI-Workbench-light-Setup.exe"
+      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.162/Cale-AI-Workbench-light-Setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OGtGWlNsNGFvSnl5RVdNNUkvUGtDanJFbVRIMzh2T2hlb2lGVFBodUpNSEEvc3VGNmpVVm80Rzhjd2tWZlI2MW1FNUNzdDRVRW9vRzFWUmxqV0ltZlFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTU2NjAwCWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE2Ml94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNjIKMWMzbXIwZjNkYnRQVE9LRTZSc29lL1NnQytpb016WE5tb3dpZVlUcHZFRlpiVEdLRHpZNk82SXRwRHZNZlpsQnVYMkZGcjNrc2c2bThUS1VIcVRpQ2c9PQo="
     }
   }
 }
