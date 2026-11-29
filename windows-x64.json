@@ -1,11 +1,11 @@
 {
-  "version": "0.24.137",
-  "pub_date": "2026-11-29T04:30:09Z",
-  "notes": "Music videos made from an existing recording now retain scenery when the request excludes performers. Cale understands formatted shot plans and keeps performer directions out of fixed-camera scenery shots. Video Studio prepares only the vocal track needed for singer synchronization and records separate soundtrack and rendering times. Original recording progress now distinguishes preparing a recording from writing a song.\n\nSource commit d6b723f on the Workbench development branch. The installed render speed for this release has yet to be measured.\r\n",
+  "version": "0.24.138",
+  "pub_date": "2026-11-29T05:13:07Z",
+  "notes": "Chat can read public sources previously misclassified as private and recognizes requests to skip web search, including curly apostrophes. Research instructions distinguish article publication dates from event dates and flag stale evidence.\n\nVideo Studio estimates kept-recording render time by counting preparation once and shows an estimate for custom durations. The video worker can confirm a solo singer when a hand resembles a second face. Current rendering dimensions and refinement settings are preserved.\n\nSource a07da6a on the Workbench development branch.\r\n",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.137/Cale-AI-Workbench-light-Setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OGkyQXI2TGlqNzBSU2ZlZWpudWhETVJDY2pIVEo5WDl6cEo1QUduWk5wUTU5UjRHTERtSllIRVpBeVZuOEU1L3lEYUgwcTY5STdrYWd3YzFJeDd5L2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTI2NTIwCWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjEzN194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xMzcKbkExU2pPOGZuaFIrODhXek5jaTNqc2VDaDdnd1VaY2g3QU1QTDA0ZTE0YXQ1WW8wdmJDMzQrZWNyNHBNVjIwUk5GMSs3bXA1d2xnVjdGT054NGVYREE9PQo="
+      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.138/Cale-AI-Workbench-light-Setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OGlEZXBHR3N1MjJTdTdBT0oxTHZ6bXNRamU5M204NEg3SHkrWXBvK0pEUFZoTzJUQlZXak1HMjc1aWRxSlVUcTRPbFlxNm5XT1Vtb1RHaFhkQ1VETXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTI5MTI4CWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjEzOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xMzgKcUdsV0hLR3BEbFpZcHNNdko0Q2ZTWktZUUM3MmNCSUxaNG02SzVsTk45WFd5bU1kUURGaFo2WjZRVy9saFVpQWF4QlBhd3pVbElraDg5S1V1am5xQmc9PQo="
     }
   }
 }
