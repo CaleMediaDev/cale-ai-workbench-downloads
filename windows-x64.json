@@ -1,11 +1,11 @@
 {
-  "version": "0.24.165",
-  "pub_date": "2026-11-29T14:43:01Z",
-  "notes": "Video Studio now follows the same render if the local engine's acknowledgement or a progress reply is lost. This prevents an accepted shot from starting a second time. Previously generated prompt encodings can still be reused, and a rejected cache graph can fall back to ordinary text encoding.\n\nOn an RTX 3060, the one-second Michigan creek test submitted one job after deliberately dropping both replies. It reused both prompt encodings and produced an MP4 identical to the uninterrupted render.\n\nThis update also includes improvements to speaker photo recognition and animation, video continuation memory use, and local Chat. Chat handles explicit JSON requests more consistently and skips empty replies in saved conversation recall.\n\nSource commit `1c373c0478b157eb919a6ba13b9c5b13e5e37c4f`.\n",
+  "version": "0.24.166",
+  "pub_date": "2026-11-29T15:04:48Z",
+  "notes": "Video Studio's prompt cache keeps frequently reused Wan encodings and repairs a damaged encoding when it regenerates the prompt. Verified locally with real 8 MiB encodings.\n\nExtend clip accepts longer directed extensions. This release improves timing for imported clips with mixed frame rates or a soundtrack that continues past the last picture. It also preserves approved audio during final assembly and uses less temporary storage for consecutive extensions.\n\nSource commit `2ad8fb26a06eddd20169ef31c2b773e3682142db`.\n",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.165/Cale-AI-Workbench-light-Setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OHUrSGhtL0ZYNHVTS1VkNVlza0lacmhZcW1HUVlmZFBQNHVjVjMrZDR3TGw1eDFQMXBCZkttZ2IzTmxIc3dnUWR3dmFRT3hPSFRmdlhPT25aRU5DQ3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTYzMzIxCWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE2NV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNjUKdVVNdk1ybUVrTFNTZ2s5eURSRlJxd21wbFU0aW5ick96Nm9FUi9WVjU0TmtuV2JHT2JIalBlUkM5ZU4yK3VFMmQyQkdCaElKOFVxUk5KbzkxQXp4RGc9PQo="
+      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.166/Cale-AI-Workbench-light-Setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OGh2SFRWZ2x5dnByTjRRMUdURWliUGZrQXNqQ216Qko1RXN6OFZLbjk3SjJkTzhzU0U0L1ZOZ2htZkRBYS9xWFlGdDViQVduTXFoRUhLRHRJTFBiOFFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTY0NjA5CWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE2Nl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNjYKcnJuVENwTDNrd1J5UExMK3NHeE5Xa0R0aHRtM2FTSDJadmxRMm9GT0o4NURPa2g0VVpoSzJOVzhEc1hyaTN5TW5iQTIrYWtETGVvM05abS9CdDA3Q1E9PQo="
     }
   }
 }
