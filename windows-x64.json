@@ -1,11 +1,11 @@
 {
-  "version": "0.24.184",
-  "pub_date": "2026-11-29T22:10:44Z",
-  "notes": "Chat can use a trailing Lyrics: block to time a scene change against an unchanged recording. Ask for a cut when the first chorus starts and include the labeled verse and chorus. Fast Draft also records completed sections during long renders for recovery.\n\nSource commit 9a957fb866054eff5b0dd08a4d66d63b7ed123b7.\r\n",
+  "version": "0.24.186",
+  "pub_date": "2026-11-29T22:40:42Z",
+  "notes": "Cale checks the generated reference for a portrait drummer cutaway before animating it. If the face is missing, Cale tries a second image and caches the accepted replacement. Explicit framing such as a close-up of the snare or a rear view still takes priority.\n\nSource commit 10a5053201777b839d20763c1bcf4836875c1fee.\r\n\nContinue also recognizes saved draft project folders when Windows returns an equivalent path.\r\n",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OG1IR0ZZWTAxR3FCNjAzYWpSRnBKaXdJcG5OOEk1ZStRQkdHRWN4UDV0bjFQOWxtRW9Nb2hQcTVCdzB2VXhQMWNNZ0hxQnlzUmVETFFYSmw1RGQwRGdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTg4NjQ1CWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE4NF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xODQKSHJOQytzdmlWclRFblFKeWI2TkN4dzlVZmljQkxwVjRRZng5ZjBJdDVGaTlVUDZJdjIyaEpydFFLeEtQbml1ZDl5SFZkcGpEdklGV05MZGl0YVBUQnc9PQo=",
-      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.184/Cale-AI-Workbench-light-Setup.exe"
+      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.186/Cale-AI-Workbench-light-Setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OHBaYzZleUJNWFU4ZGpCbVorMC9KdjlJYzB2bWZPb1EvSjJSdFdXVm9FQ081OFVBRU92SVRDbWNkc2w1aU5MdFAyZHQyaCtSMXV4dmtyZHpGam1KdEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTkwOTMxCWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE4Nl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xODYKL3lFRDFPZUs1VllxTkQrUElHK2pXeTkvVHZzTzc2YVdwTjhFMEloN1BCWUxVNFY3cXExRUZjT0NXOTc0L0hjdll3RDY2WEJmNzVyWHFaZWtpaHU4RHc9PQo="
     }
   }
 }
