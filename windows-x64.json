@@ -1,11 +1,11 @@
 {
-  "version": "0.24.158",
-  "pub_date": "2026-11-29T11:07:38Z",
-  "notes": "Cale calculates small factorials locally, including expressions such as 5+3! and 3!+4!. Factorials from 0! through 12! are supported in these direct calculations.\r\n",
+  "version": "0.24.159",
+  "pub_date": "2026-11-29T11:43:56Z",
+  "notes": "## Faster retries for Video Studio reference pictures\r\n\r\nVideo Studio can reuse a generated reference picture when its description, seed, canvas, models and local runtime match. Changing only one shot lets the other matching shots reuse their original pixels. The bounded on-device cache respects the 2 GiB disk reserve.\r\n\r\nChat also reuses its local HTTP opener for sequential work. Event-invitation prompts that already supply the necessary facts can skip optional memory lookup. Requests for saved event details still use recall.\r\n\r\nRelease source commit `d266c4617bfe40a5a380cd94d30ba79b9be3eb2b`.\r\n",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.158/Cale-AI-Workbench-light-Setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OGdTVlFXM3BTeEJhZ1B5UDVWcXUwbmRkdjA5b21oTnI3K0R3ZXZnWDJTQW5tdnhMTWozUW1kTzZOSE9EazJhc0JGc2JjMnkrWXFTaDVJR0hjUDZKb2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTUwNDAwCWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE1OF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNTgKSnZSTWplSnF3WktuUXVXWnFmZTJ5bFpKUFcwQkNKVG9VK21wYUk2ajkyVUdpZFJjRTIrSGxxL25pTThoK3pnQXI4a2FNcWJMZzd5WGx6aEtIVG1FQ2c9PQo="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OG0xZnF1R1RmZ1B1T0xqSFZ5amxTMWtmQjdnay8rZGoyeTMyVDg5R0EzRWJWOFVtYXJYNnVRU01RNXR1ZUhTT3BUSlVGcTdrVG9BUGpXZG1SMk1vOFFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTUyNTQ5CWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE1OV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNTkKY1NiUDFFSVZPSGpBMW1teWNIRzdOL3BOb0FkbW1TUHp5d09rNDJUNkUyeE1rUy9YVmpnMTRiMFFaQ2hvYTFNYjdtS2VyTTVvVjJncWFjSndxZWlSQ0E9PQo=",
+      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.159/Cale-AI-Workbench-light-Setup.exe"
     }
   }
 }
