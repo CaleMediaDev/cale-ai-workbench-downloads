@@ -1,11 +1,11 @@
 {
-  "version": "0.24.151",
-  "pub_date": "2026-11-29T09:56:13Z",
-  "notes": "## Preserve the camera and performers in speaker videos\r\n\r\nA singer opening the video, a drummer cutaway or an orbit around a speaker now stays in the shot plan. A fixed, beat-driven cabinet is available when the entire requested shot is a speaker pulsing. Video Studio uses that same distinction when it prepares your recording for lip sync.\r\n\r\nRelease source commit `b88158802514b039150f4c4c0672f3282721f784`.\r\n",
+  "version": "0.24.152",
+  "pub_date": "2026-11-29T10:08:25Z",
+  "notes": "New Chat conversations can answer signed integer arithmetic directly on this PC. For example, 5345 × 4534 now returns 24,234,230.\r\n",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.151/Cale-AI-Workbench-light-Setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OHF6cWdudUJGVitRdVQ4ZWdPUUJodnRHQnVyRHBmeUE3MUpNL004aHg1VHhjTE1zNW1uYUlkbExmU3NTaHJzbnY2TnFMZlFaUWJmT1Q4RjBrbWV5QVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQ2MDkzCWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE1MV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNTEKS3ZiZEFKMGo3NkdXeEhBV0h2MGJvMC9Kazc0UGdLTW4rU1NITGoyVXdBa0JNQm1xRHlab2NBdXRmRTlGK3o4c0kwVW9jS05DSFAyYTlQakNjMVI5QXc9PQo="
+      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.152/Cale-AI-Workbench-light-Setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OHB2NG90eHA4V3lrY2xaZEdmVUxKNC80M0h3ZVVsUmpVQ2tNcEpnQkR0WThhKzZGamhWOFJxMTJGSWhYVnRkTi9GWFhQdFYwazlldEFjOENXendnUHdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQ2ODQ1CWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE1Ml94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNTIKcUpIWWdGN0MraVZaa2ExS1luSmxBUnZ6alJQVExqT1F1RFFSM3ZJVEJibDNDYnpMTG81VU1FNnBFbEI4Ujd1bURUcnBxRWhKT2pJb0ZPb0NiZHdHQUE9PQo="
     }
   }
 }
