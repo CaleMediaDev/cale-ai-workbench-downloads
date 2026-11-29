@@ -1,11 +1,11 @@
 {
-  "version": "0.24.164",
-  "pub_date": "2026-11-29T13:58:40Z",
-  "notes": "Animate a speaker photo to your song in Video Studio. Choose a starting image, use Standard, and type “Make the speaker in this photo pulse to the beat.” C.A.L.E. uses the recording to move a clearly visible cone while holding the cabinet and room steady. It uses the ordinary photo renderer when the image is ambiguous or your prompt calls for other action.\r\n\r\nThe local worker produced a one-minute 864 × 1536 clip at 24 fps in 5.15 seconds using a prepared photo and recording. All 2,814 AAC packets matched the approved track.\r\n\r\nThis version also includes a retry after a saved preview fails, preserves explicitly requested stage settings in cutaways, and recognizes more word-limit requests in Chat revisions.\r\n\r\nSource commit `5a7bc734b2482713666f80ce8d72c53286fae9f2`.\r\n",
+  "version": "0.24.165",
+  "pub_date": "2026-11-29T14:43:01Z",
+  "notes": "Video Studio now follows the same render if the local engine's acknowledgement or a progress reply is lost. This prevents an accepted shot from starting a second time. Previously generated prompt encodings can still be reused, and a rejected cache graph can fall back to ordinary text encoding.\n\nOn an RTX 3060, the one-second Michigan creek test submitted one job after deliberately dropping both replies. It reused both prompt encodings and produced an MP4 identical to the uninterrupted render.\n\nThis update also includes improvements to speaker photo recognition and animation, video continuation memory use, and local Chat. Chat handles explicit JSON requests more consistently and skips empty replies in saved conversation recall.\n\nSource commit `1c373c0478b157eb919a6ba13b9c5b13e5e37c4f`.\n",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OGxrNk1Ca3RFRTZSUDBoUVhVVnhtZVJFL0d2VWVHQ0VsRjhWUDd1YXg2a3VOYjMwaDBWbzJDakg2Q1lJeHlDY2d6eDVnME5PU0wwUE5sSEwzdU14Z2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTYwNjUyCWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE2NF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNjQKUkRXUVY3REV1M2N0R3ZxUEFUYmNSc2c3aTVyUzk0VzNxQ3NEZzhoeTRXbFlvdTIwdExZbEFNSDlpVGJCVXdsdXVQOTVoczkwbzZkTzQ3aTR2OUdBQnc9PQo=",
-      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.164/Cale-AI-Workbench-light-Setup.exe"
+      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.165/Cale-AI-Workbench-light-Setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OHUrSGhtL0ZYNHVTS1VkNVlza0lacmhZcW1HUVlmZFBQNHVjVjMrZDR3TGw1eDFQMXBCZkttZ2IzTmxIc3dnUWR3dmFRT3hPSFRmdlhPT25aRU5DQ3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTYzMzIxCWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE2NV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNjUKdVVNdk1ybUVrTFNTZ2s5eURSRlJxd21wbFU0aW5ick96Nm9FUi9WVjU0TmtuV2JHT2JIalBlUkM5ZU4yK3VFMmQyQkdCaElKOFVxUk5KbzkxQXp4RGc9PQo="
     }
   }
 }
