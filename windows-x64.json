@@ -1,11 +1,11 @@
 {
-  "version": "0.24.153",
-  "pub_date": "2026-11-29T10:17:15Z",
-  "notes": "## Put the singer's facial reference on the singer\n\nWhen a music video opens on an object and then cuts to the singer, C.A.L.E. now applies the saved performer's appearance and vocal directions to the singer's shot. A speaker on a rug can keep its own camera angle and setting. An uploaded opening photo still applies to the opening shot.\n\nThe previous Windows worker assigned the singer's reference to the loudspeaker. The corrected source passed the performance planning, saved performer, uploaded image, timing, and reference-photo tests.\n\nRelease source commit `9f023d1e9a754b682c29e0d83ec2d97683d10d09`.",
+  "version": "0.24.154",
+  "pub_date": "2026-11-29T10:26:10Z",
+  "notes": "Ask consecutive arithmetic questions in the same Chat and get exact local answers. Requests that refer to an earlier answer or ask for a particular explanation still use the conversation context.\r\n",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.153/Cale-AI-Workbench-light-Setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OHZBOTk3R1l1SE5VbThmaGNORTRTWFQwSGM5cC9YS2czYk8vY3BqSDhOYVI2ZFdONndGVGZ6RHE0WG5kL05HYmlBMGh0Qk91MHExcjhvQzlaMFBlK3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQ3MzY5CWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE1M194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNTMKUEY0d1MrdzFkTjJlaTM3MHUrT1VtUHZhZDEzMjJjVWQrZm9pZjBJbjZqT0JTMWQ5UUphUng0MDM5WnQzbVNCTTVRaU1WUkZoS1BlVXNJa2htNHZrRFE9PQo="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OGg0eUZCOWNpVzdOTGt6cW93Z1lsb2s0RWxsaWlhT0dvbmphTDZvZDMybXBCYThraUViMldYOG83WlRjS1FFS2ZOblU1d1BMdjQxcWVZR1NyclliQ0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQ3OTAwCWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE1NF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNTQKZDVUZmNCVkl5Vnl2V3ZyMm1BY0NLc1UvL2dFVXJWU0RKNzJic2FMK3R0NmhXTWV5MFhtVW1ac2UrSCtlNSt4OS9venFPelNaV0NlVlIra0l2TFdFQkE9PQo=",
+      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.154/Cale-AI-Workbench-light-Setup.exe"
     }
   }
 }
