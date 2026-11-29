@@ -1,11 +1,11 @@
 {
-  "version": "0.24.160",
-  "pub_date": "2026-11-29T12:08:01Z",
-  "notes": "Automatic local Chat can use the verified Qwen 9B model for a format-constrained revision when it is already loaded. Ordinary conversation keeps the fast model.\r\n",
+  "version": "0.24.161",
+  "pub_date": "2026-11-29T12:23:09Z",
+  "notes": "## Video Studio uses less temporary storage at camera cuts\n\nWhen a music video cuts away to a new shot, Workbench now skips writing nine full-resolution frames that the renderer would never read. It still saves the frames that the next shot uses for motion continuity and the frames needed to recover an interrupted singer performance.\n\nThis update keeps the existing HD sampling and vocal timing settings.\n\nOn an RTX 3060, the same five-second country music video went from two extra files totaling 77,414,656 bytes to zero. All 120 frames matched the previous gallery export. The checks for continuing long shots and restoring interrupted sections passed.\n\nVersion preparation commit `1bef06a3b5c8cd327c066b70002423a34c1f7791`. The packaged lip-sync worker also includes `bf0c441`, which avoids a temporary frame copy during export. Four exports of the same five-second singing clip produced identical MP4 files.\n",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.160/Cale-AI-Workbench-light-Setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OHVabmdrZzVjaEtwejFETFBMeVYwN3JSN01SY1J0dUZiUHN1WDMvRS9CYXpZRk1vKzFva1F1RDJVanlhQkVoQ0JtaVBFY1FhTVFTV3ZpUC82UDFPbEFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTU0MDIyCWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE2MF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNjAKY3NWVVNtbjRhVjlrZSs2b1VSQVNvNlhWZWxzVmFPazZjQXFpeEg4RGhUTFRTLzEvdnpNS2E5TmxwWGs1Z3pUN0J2VXNQdjRldFVPNXVMZHNYV3p5Qmc9PQo="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OG45SGVtY3ZBblBWNGxmUG1qOU1GUkU1dTR0WWJ6VHdqMWRiQ1ZmckdGY3VUVWMvSXkzWVJKRWpHVTZsRGJ5UWducEp0UWovU2pibW1JSlBIY0JYeWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTU0ODkyCWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE2MV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNjEKSm5yUWg4MUVGSzM2NEwvdzU1NnFsaXNqM1AySEtGSlJtdkNjemgycDZsSjJTbmhQb0YvQ3JOSGFXN2Y5b2piS2Q2bVFlcEh4S2xvc0VGUEVmdDNiQVE9PQo=",
+      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.161/Cale-AI-Workbench-light-Setup.exe"
     }
   }
 }
