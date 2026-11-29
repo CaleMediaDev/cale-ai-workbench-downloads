@@ -1,11 +1,11 @@
 {
-  "version": "0.24.173",
-  "pub_date": "2026-11-29T17:49:53Z",
-  "notes": "Video Studio honors the overall video length when a prompt also includes camera cut times. A six-second video can cut away at two seconds and back at four seconds. Typing “.25 minute” now selects 15 seconds. With only a cut timestamp, Auto leaves four seconds for the final shot.\n\nLong speaker videos analyze stereo recordings in four-second blocks. The beat-analysis worker used 42 MiB of peak memory on a 30-minute track, down from 343 MiB, with identical bass and treble values. A three-minute speaker-photo comparison produced byte-identical MP4s with all 4,320 frames and 8,437 approved audio packets.\n\nChat recognizes more “why” questions about current public events for web research.\n\nSource commit [3b8aed4](https://github.com/CaleMediaDev/cale-ai-workbench/commit/3b8aed4f81914fa5a9a7bbd3eae31546bdb047da).\r\n",
+  "version": "0.24.174",
+  "pub_date": "2026-11-29T18:18:14Z",
+  "notes": "Music videos now recognize requests to change scenes or hold one shot. The singer reference keeps location details and omits vocal articulation instructions for resting poses.\n\nChat reads fallback publishers concurrently after a rejected first source, recognizes additional publisher dates, and shows how many sources it read when a search was partial.\n\nBuilt from source commit 489a92e. The signed Windows installer and version signature were verified. Packaged scene-planner checks cover a rooftop cutaway and an explicitly continuous shot.\r\n",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OHFOZWE2amY2cUhDeHA0STRPM1Jzb1JySlBFRmR0TGVSQm1hRWNyWmJ6K2dmaEMrYlVJd0IvaUlpZmlTVWs0cEZOWWxpY1RqSktYMWl3dzV5WWR3TGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTc0NTMwCWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE3M194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNzMKbTM0THBkaXNRdlpHVG0wejFwdHJlbTNMZVlNR2srejNONHRUdmlzVVhlSzZLcTdwWUZ6eTFkeis2V1hXUUNNVFJIdno3SXF3MU5IbDFvSVNLenVwQ1E9PQo=",
-      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.173/Cale-AI-Workbench-light-Setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OG5HZTBJMWV5aEcrWE5MRUtOOXhQcjRBVXJ6eUdVVittS21ocis2d0dRTWdrYmsvbUhXRFJjYjB0aTZVT1NrUHBMNUQyWGk1RG0wTkthZXV5bXU0end3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTc2MTY4CWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE3NF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNzQKWlh0d2ttYlUyUE1ZQUc5V3RPWEpRb3I2TkFkRDdjZzkwMXFoUVhQT2gwbXNEQU1lRC9zcHR6Qld1QlFDTzliNUtuRlJlOEF0OG5mdW5zWStzd1ROQnc9PQo=",
+      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.174/Cale-AI-Workbench-light-Setup.exe"
     }
   }
 }
