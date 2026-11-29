@@ -1,11 +1,11 @@
 {
-  "version": "0.24.140",
-  "pub_date": "2026-11-29T06:14:59Z",
-  "notes": "Private Chat now explains when a standalone current-news question needs a public lookup. It can return that reply without loading a model. Attached files and existing conversation context continue through their usual routes.\n\nSource 73c729b4933f6b4bb8a9459a4f9e7bf151cf5a7f.\r\n",
+  "version": "0.24.141",
+  "pub_date": "2026-11-29T06:32:41Z",
+  "notes": "Video Studio can finish HD phone shots faster on a 12 GB RTX 3060. A five-second continuation saved about three seconds during decoding in our Windows test. If GPU memory gets tight, Workbench retries that step using smaller tiles and reuses the generated shot.\n\nPreparing video references and audio now avoids unnecessary memory copies. Workbench also skips writing conditioning data that exceeds its cache budget.\n\nSource commit 7749df1606b63849b22160064a849f7b73447feb.\n",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.140/Cale-AI-Workbench-light-Setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OHF0R0tjbDdYemMxcDVicWpTR2J2a2Q4NnZ5MkxOVnlNY2VxZWRWR3N0WXhLNUR0bm5JRjVWb3k2bVZORG11ZW0xbG9YeXhYdUl2TlpPOWdrU1BaWGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTMyODQwCWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE0MF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNDAKakFraHJMdDQ2WVFrZ1lpaldpSlpISUt6bnYvWkZ1QXdobEpqUW1zN1lmZlV4aDBIZ1JRaHgwdElLKzhtaUJ1N21pL0R3MjF0bEFQdjF0YmwrNGtPQkE9PQo="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OHNvRkM1dmF1N09Nbk1pSjZOd2pmMHNUdGMzazRzZDl0QW5DSk83V1h5M2diRVZwWmdudURnUXY4MWdhbVM2Z3Q2aG1uY3RVU203Z0dadFl2TmJmakEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTMzODkyCWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE0MV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNDEKeDhCUWw2VGtCMlROaFVUNUhHSW9uZFVsNExSYWI2cWw3M2lTTkZBSklvMXBVaWIybUhBdERHSTZXMUQvSjAzVFJ5eGFxWkc2ODNKaFRYWlZNbU0yRFE9PQo=",
+      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.141/Cale-AI-Workbench-light-Setup.exe"
     }
   }
 }
