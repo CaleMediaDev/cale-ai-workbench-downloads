@@ -1,11 +1,11 @@
 {
-  "version": "0.24.183",
-  "pub_date": "2026-11-29T21:28:44Z",
-  "notes": "## Video Studio\r\n\r\nMake HD saves one small progress record per finished section. Continue verifies and reuses completed sections after an interruption. It also reads progress saved by older versions. A one-hour test timeline wrote 0.87 MB of progress metadata, down from 313 MB in the previous implementation. The measurement excluded GPU generation and video encoding.\r\n\r\n[Source commit on GitHub](https://github.com/CaleMediaDev/cale-ai-workbench/commit/89a68ad2fe2c418b808329999a337276920278b4)\r\n",
+  "version": "0.24.184",
+  "pub_date": "2026-11-29T22:10:44Z",
+  "notes": "Chat can use a trailing Lyrics: block to time a scene change against an unchanged recording. Ask for a cut when the first chorus starts and include the labeled verse and chorus. Fast Draft also records completed sections during long renders for recovery.\n\nSource commit 9a957fb866054eff5b0dd08a4d66d63b7ed123b7.\r\n",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OG1aWERFT2tnbmdVaVNUYzMzVnFldjlSKzdzUkxua0tJdU9zdGduQlRsa2s0dVJ6V3NGM0UwY0liQlNVNWVNV2lvMTFwSFFhR09VV2U5Wkk5SllaWEFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTg3MTkxCWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE4M194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xODMKNHdaRjEyVU5tV210MHZFbytwQXA1SXN6RWh0WUJzaU1MY1ozVVlkdkFmdHowVk4vYlJrRGZUTUpxZ1V5cG11Wld2dzkwcWliaFpKY2I3VlAwTWFsQUE9PQo=",
-      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.183/Cale-AI-Workbench-light-Setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OG1IR0ZZWTAxR3FCNjAzYWpSRnBKaXdJcG5OOEk1ZStRQkdHRWN4UDV0bjFQOWxtRW9Nb2hQcTVCdzB2VXhQMWNNZ0hxQnlzUmVETFFYSmw1RGQwRGdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTg4NjQ1CWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE4NF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xODQKSHJOQytzdmlWclRFblFKeWI2TkN4dzlVZmljQkxwVjRRZng5ZjBJdDVGaTlVUDZJdjIyaEpydFFLeEtQbml1ZDl5SFZkcGpEdklGV05MZGl0YVBUQnc9PQo=",
+      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.184/Cale-AI-Workbench-light-Setup.exe"
     }
   }
 }
