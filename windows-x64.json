@@ -1,11 +1,11 @@
 {
-  "version": "0.24.156",
-  "pub_date": "2026-11-29T10:45:27Z",
-  "notes": "Cale now preserves factorial notation in arithmetic questions. Expressions such as 5+3! go to the model with the exclamation mark intact.\r\n",
+  "version": "0.24.157",
+  "pub_date": "2026-11-29T11:00:53Z",
+  "notes": "## Portrait framing for onstage singers\r\n\r\nVideo Studio gives a singer room above the head in a generated portrait stage shot when the prompt leaves the framing open. Specified close-ups and wide audience shots keep their composition. This adjustment uses the same reference generation pass.\r\n\r\nRelease source commit `33189775b5860f9214dfc5eabc13cb11578d953b`.\r\n \n0.24.157 retains the 0.24.156 calculator behavior on factorials. A correction is in the following release. This version is staged for automatic-update testing.\r\n",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.156/Cale-AI-Workbench-light-Setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OHJKN2dmbWtscWg2K0FYQzB4clM1b1JUYndYMk5XTE42anFxem9GQUttUmFvRmNSYnRqNjU5U2Q1U2xXS2FodytkYXpYby83R29CWStYcFlSYXB6YVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQ5MDY3CWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE1Nl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNTYKTDRNenFNaXg1M3drc1JBRlZZaGhQK0U0dXdjSnBIWU1mL08vM3dxWXNEajFNcUxqNUF6aXZXcGdidWRXbHhxb1FOSGU2TTc5ZUV5bDlPSVJidUpWQkE9PQo="
+      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.157/Cale-AI-Workbench-light-Setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OHNSOGxlLzRMZEtyWFNLS0VLNnhaSVZ6RmJQdVd2NVM3OXQvNW5PY3JyUWFWMFE5Z1BhclZ2YTB1ZFpmN2tQSDFjN0VUaFAvbHQrQ2dOSFZ4UnJIM2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQ5OTM0CWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE1N194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNTcKSlMzQ0o0eEZndzczOGpKeEQxUnNHeHUwaE8xYSttRzdqWkpoVkR3aG5kcWRQYk9mL2ZuVHJ5UnptU28raWRueXd5U1VoYkdaa3poWkNQSUZQSS96RGc9PQo="
     }
   }
 }
