@@ -1,11 +1,11 @@
 {
-  "version": "0.24.150",
-  "pub_date": "2026-11-29T09:42:50Z",
-  "notes": "Cale AI Workbench 0.24.150 for Windows\n\nFor music videos that explicitly open on a dashcam view of a driver and cut back to that driver, Cale carries the requested cast into the return shot. This avoids an extra model planning call on that route. Point-of-view shots and explicit offscreen performers still use their existing planning path.\n\nSource validation used the recording and request from the previously miscast six-second video. The prepared excerpt matched the approved AAC audio and selected the blonde driver in a denim jacket.\r\n",
+  "version": "0.24.151",
+  "pub_date": "2026-11-29T09:56:13Z",
+  "notes": "## Preserve the camera and performers in speaker videos\r\n\r\nA singer opening the video, a drummer cutaway or an orbit around a speaker now stays in the shot plan. A fixed, beat-driven cabinet is available when the entire requested shot is a speaker pulsing. Video Studio uses that same distinction when it prepares your recording for lip sync.\r\n\r\nRelease source commit `b88158802514b039150f4c4c0672f3282721f784`.\r\n",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.150/Cale-AI-Workbench-light-Setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OHBhZTA1QjlmeFFNV3QzallXbTByZW1WOG5iUFU1VU1pWm1HVm1mbDBIQllqT2VDTjV6dmJIM1MxbkJMVWRDKzdBZG5NNTc0Vm13UU5ueXhHVUlRZndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQ1MzA3CWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE1MF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNTAKVzdoVkhBaHhtRTBnU1ozTitwM0YyZk9SMWJER04wenZSSlhPWjkvdG15Ris5SW52M1l0YkIySlExdnBZN1R0a3B3RWhKUk8vMGZ0ZC9ISDVoclZWQXc9PQo="
+      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.151/Cale-AI-Workbench-light-Setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OHF6cWdudUJGVitRdVQ4ZWdPUUJodnRHQnVyRHBmeUE3MUpNL004aHg1VHhjTE1zNW1uYUlkbExmU3NTaHJzbnY2TnFMZlFaUWJmT1Q4RjBrbWV5QVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQ2MDkzCWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE1MV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNTEKS3ZiZEFKMGo3NkdXeEhBV0h2MGJvMC9Kazc0UGdLTW4rU1NITGoyVXdBa0JNQm1xRHlab2NBdXRmRTlGK3o4c0kwVW9jS05DSFAyYTlQakNjMVI5QXc9PQo="
     }
   }
 }
