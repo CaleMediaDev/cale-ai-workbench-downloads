@@ -1,11 +1,11 @@
 {
-  "version": "0.24.170",
-  "pub_date": "2026-11-29T16:34:16Z",
-  "notes": "Video Studio loads the geographic atlas only for scenes that need it. An unavailable atlas previously stopped ordinary footage before rendering began. Documentary maps also avoid redrawing the featured shoreline behind itself. All 288 frames in three map comparisons matched the previous version.\r\n\r\nThe music-video planner honors explicit cuts, keeps angle changes out of prompts that request a fixed camera, and uses the same singer reference across requested views. When the timing is open, it looks for a gap between vocal phrases.\r\n\r\nSource commit `a61061dbfb43e60c8a5ad1bd7432a6147655e23b`.\r\n",
+  "version": "0.24.171",
+  "pub_date": "2026-11-29T16:58:19Z",
+  "notes": "Cale can follow a driver through instrumental breaks, cut to requested scenery, and return to the opening shot with the original driver and setting. Night-driving cutaways preserve the location and lighting. When two vocal lines share a shot, sustained gaps now get explicit resting-mouth direction.\n\nSource revision 50711bb. Seven video source test programs passed. Rendered mouth motion still depends on the video model.\r\n",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OHFVQWpSbHRGSUZhb3BWejBxMDNsbUhjSWxnaXVOaGxEOVl1YU9YTHZ6OUxCTUMraDRUYjV3ejB4bE9haXJXWEVKQi9Ra1d3QXRxQ1VLRVFCdFZGaFF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTY5OTk2CWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE3MF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNzAKck9rSWxxSG1WMDJGcEozWGJrVXdtYzNHVzhHWE9RR2IxTDRqejZEWlhwVnpiTFR3ZXAxcFZYSnowbkowaS9wZEZhY25acUE4TEVUbWkrd0h6RXg0Qnc9PQo=",
-      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.170/Cale-AI-Workbench-light-Setup.exe"
+      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.171/Cale-AI-Workbench-light-Setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OG42cDhnOU5uUWxpOUVoaWdyOEU1ZGc1alNtZTYrRnh0T3VzbE5vdjBtNHJiWkRNaGExSmRzOUZndXRVdnQ2VzVZMDh0NVI2SmZQblBmZHhPQ3ZzS1FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTcxNDMxCWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE3MV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNzEKV3h1KzA2ZytaZy9hbG4rUWN3THVDQjRWNlVyTG1TaSs5V3JoV0tKakRKemV3TTJrZEh3VjJMRnpSNUs4ZmNXNXFwL2JPQXVqdmc3RU5jbnV4aHE4Q2c9PQo="
     }
   }
 }
