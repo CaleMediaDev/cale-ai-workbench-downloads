@@ -1,11 +1,11 @@
 {
-  "version": "0.24.181",
-  "pub_date": "2026-11-29T21:00:53Z",
-  "notes": "## Video Studio\r\n\r\nMake HD uses less system RAM when finishing a saved Fast Draft with the verified faster decoder. On an RTX 3060, peak process memory dropped by 1.9 to 2.3 GiB in paired four-second tests. All four MP4s matched byte for byte. The three HD refinement steps and original soundtrack are preserved. Render times varied from 108 to 115 seconds across the four runs.\r\n\r\n## Chat video prompts\r\n\r\nChat distinguishes the requested duration of the full video from the duration of an individual shot, including when the total length appears at the end of the prompt. A singing cutaway can now follow an instrumental opening.\r\n\r\n[Source commit on GitHub](https://github.com/CaleMediaDev/cale-ai-workbench/commit/6394602f7c8f1eeaf761abcb0b555f0b77f59a67)\r\n",
+  "version": "0.24.182",
+  "pub_date": "2026-11-29T21:15:42Z",
+  "notes": "Portrait music videos now frame the drummer with room for the head and sticks when you ask for a drummer cutaway. Explicit camera directions, including close-ups and rear views, still take priority.\r\n",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OHBLTGJsZGJlM3kxeG9kS1RDS0w4a0l5aVZEOG9Hc0lpVStlY2toM2k3dWJqd2Vpczltdnk3NzlCVkk2cWtGbTZoZ2xJQ3c1NGVZNUUzVWVnWjkyUGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTg1NzY1CWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE4MV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xODEKOHBENGxvOFBycnVWYll4RkF0dVVlSVY4YWlNc1M5SGI5N0JSTUVJN09Wb2RuTEdtU1U3eWtlakU1eUR4WDIyMk8vUEY5TFlyRVFIOGNWdk5GNERCQXc9PQo=",
-      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.181/Cale-AI-Workbench-light-Setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OHROL0JyRGhZMmVqOVZyM0wrc1gwZjBDRmJmY05PNEJ3bnpDaU1BRno0STF4TGJoV3BTdXBpdXFRSmhqY05ERmZqZ1FrbjJOZEI1aVZaemkzcWJjZGc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTg2NzI4CWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE4Ml94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xODIKNXlqMHloRTdiOUFQR3pnSnBlTmMwTTloUE9vcTQwNzVZejJVdi9QaGtFSEV3Nk9QQ1pud3lBcGtRRjBYdERwanVoWENSNXhjZ09jS0lSUUJPbVFnQnc9PQo=",
+      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.182/Cale-AI-Workbench-light-Setup.exe"
     }
   }
 }
