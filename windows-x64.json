@@ -1,11 +1,11 @@
 {
-  "version": "0.24.148",
-  "pub_date": "2026-11-29T09:16:01Z",
-  "notes": "Cale AI Workbench 0.24.148 for Windows\n\nWhen you change a music video's visuals and keep the same recording, Cale can reuse the most recent verified vocal track in that project. A changed recording or damaged track triggers fresh separation. Render timings now record whether the track was reused and how long video runtime setup took.\n\nIn a six-second RTX 3060 worker test, vocal preparation went from 16.50 seconds to 0.84 seconds with identical WAV files. Full installed render timing is measured separately.\r\n",
+  "version": "0.24.149",
+  "pub_date": "2026-11-29T09:31:31Z",
+  "notes": "## Faster music videos with an offscreen singer\n\nWhen the video should show a single speaker bumping to a recording, Cale now recognizes that choice while preparing the audio. It can skip both casting a visible performer and isolating a separate vocal track for lip sync. The cone follows the bass in the recording. The approved audio goes into the export unchanged.\n\nThe same visual decision is saved with newly reviewed songs. A scene with a singer next to a speaker, or a cut back to a performer, keeps its regular casting and vocal-timing path. Resuming a saved performance preserves its existing cast.\n\nRelease source commit `ebb93f80a39ce22a26277f524a8411dcb97f46ac`. FFmpeg checks verified both audio-review and original-recording preparation and matched the original AAC packets.\n",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.148/Cale-AI-Workbench-light-Setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OGpFcEhtWGsydjNIcFJYRVI5U1dkWlBucTladTAvejNSTmt0NmlQMXN4aDZRMWpyR1lma1J3OUxhSVBzZm1uWFdIOXE2czQ3RUF5bEdSWHVYazB1ZlFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQzNzAwCWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE0OF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNDgKakl5UHRkTEY1MFlOSlFkdkRRdi9Sa3ZDMEdEcEpRTjF0WmZoajRLMzFoeWdNS0hGWFFhZ2ZqUFExY0NXSUk3MDZrQndDUVZXTVprSEhqSkwrWjV6Q2c9PQo="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OGllcnlOK1RyZHdKd0pFWm51UHNIY01XVjhOZDlkK1RoelRVNWd5L282TCtKbW42b1J2ODJJckV2Sm9Na2tkbFhXNThLQnlDVXNsVWJtL2FNdk1QQUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQ0MjUxCWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE0OV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNDkKcjJyNXE0cXN4MHVxcnBGR2h3Y0tCcklmejFqdVBTUlcrazRBZlNSZ3Vrdm9DeVZvT1A1aUw4bEZOWWJlWDMrMjVtejZrM1luRDBKR296NzhaTkduQ1E9PQo=",
+      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.149/Cale-AI-Workbench-light-Setup.exe"
     }
   }
 }
