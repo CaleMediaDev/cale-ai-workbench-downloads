@@ -1,11 +1,11 @@
 {
-  "version": "0.24.169",
-  "pub_date": "2026-11-29T16:12:27Z",
-  "notes": "Interrupted Windows installer downloads now reuse one staging file. Workbench reclaims an abandoned transfer at its next check, even offline. After a successful upgrade, Workbench also recognizes older temporary installer fragments in its own cache. Nine native updater tests passed, including terminating the downloader during a write.\r\n\r\nVideo Studio can reuse prepared room audio during extension review and extracts both HD song audio assets in one pass. The director recognizes explicit scene changes during continuous vocals, including a return to the original performer. Chat sidebar previews show the latest completed question in a multi-turn conversation.\r\n\r\nSource commit `140fad2fa543bbf1db20d098714ea4667ad67396`.\r\n",
+  "version": "0.24.170",
+  "pub_date": "2026-11-29T16:34:16Z",
+  "notes": "Video Studio loads the geographic atlas only for scenes that need it. An unavailable atlas previously stopped ordinary footage before rendering began. Documentary maps also avoid redrawing the featured shoreline behind itself. All 288 frames in three map comparisons matched the previous version.\r\n\r\nThe music-video planner honors explicit cuts, keeps angle changes out of prompts that request a fixed camera, and uses the same singer reference across requested views. When the timing is open, it looks for a gap between vocal phrases.\r\n\r\nSource commit `a61061dbfb43e60c8a5ad1bd7432a6147655e23b`.\r\n",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.169/Cale-AI-Workbench-light-Setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OG5xRTh2eVRSYmtOYk1RbzA5WGJjaktDUTBLU3lQZ2lSODcxU3drWVBKK1JpQjZ3bkVtSlBGSGVZNDhJYjNEMCtYVkpTMTJTWFVMRmRrVGtFSDNZSHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTY4NjgzCWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE2OV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNjkKWXVQSmpNdFhtZEowdTIwRHFsWWhjNlRxUkZVV1o3UWtSQ1N5R2pSVlRrQ29zczMzWUNnemtDWGNVdUZQS2xJeGtoVTFSSGE5Q0hBVi96a0JHMnQ4RGc9PQo="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OHFVQWpSbHRGSUZhb3BWejBxMDNsbUhjSWxnaXVOaGxEOVl1YU9YTHZ6OUxCTUMraDRUYjV3ejB4bE9haXJXWEVKQi9Ra1d3QXRxQ1VLRVFCdFZGaFF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTY5OTk2CWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE3MF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNzAKck9rSWxxSG1WMDJGcEozWGJrVXdtYzNHVzhHWE9RR2IxTDRqejZEWlhwVnpiTFR3ZXAxcFZYSnowbkowaS9wZEZhY25acUE4TEVUbWkrd0h6RXg0Qnc9PQo=",
+      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.170/Cale-AI-Workbench-light-Setup.exe"
     }
   }
 }
