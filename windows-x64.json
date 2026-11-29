@@ -1,11 +1,11 @@
 {
-  "version": "0.24.172",
-  "pub_date": "2026-11-29T17:21:23Z",
-  "notes": "A speaker animated to a song can now follow stereo bass even when the left and right channels have opposite polarity. With the same four-second recording, the old photo stayed still and the updated photo moved on all eight kicks. Both exports kept all 189 approved audio packets and their timing.\n\nVideo Studio also recognizes requests such as “Make the speaker bump to my song” and “Animate the speaker in this photo to the beat.” In four tests on an RTX 3060 PC, rendering and verifying a one-minute text-directed speaker animation took 33–35 seconds with the new frame scheduling and 40–42 seconds before. Timing starts after audio approval.\n\nDocumentary maps recognize common U.S. and U.K. names. The scene planner respects shot lengths between timestamped edits and carries requested night lighting into highway and skyline shots.\n\nSource commit [b39d577](https://github.com/CaleMediaDev/cale-ai-workbench/commit/b39d57752b6c7bb1b342a7cebec0d90209fef08b).\r\n",
+  "version": "0.24.173",
+  "pub_date": "2026-11-29T17:49:53Z",
+  "notes": "Video Studio honors the overall video length when a prompt also includes camera cut times. A six-second video can cut away at two seconds and back at four seconds. Typing “.25 minute” now selects 15 seconds. With only a cut timestamp, Auto leaves four seconds for the final shot.\n\nLong speaker videos analyze stereo recordings in four-second blocks. The beat-analysis worker used 42 MiB of peak memory on a 30-minute track, down from 343 MiB, with identical bass and treble values. A three-minute speaker-photo comparison produced byte-identical MP4s with all 4,320 frames and 8,437 approved audio packets.\n\nChat recognizes more “why” questions about current public events for web research.\n\nSource commit [3b8aed4](https://github.com/CaleMediaDev/cale-ai-workbench/commit/3b8aed4f81914fa5a9a7bbd3eae31546bdb047da).\r\n",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.172/Cale-AI-Workbench-light-Setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OHFoNFJ6enlCMXhNUHc2dTgwMTQ3b1B0aDc1L3lHWW83b2dUWVlsQ2ZrT0txcktydWxQVmQxOHpwOW1xVGYzTWpzZzd4V2pSbHp6UlNiQWJ2ZUE1UkFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTcyODE5CWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE3Ml94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNzIKVithbllwczRzZStrZ3l6TXF6dmU5VkU1c1dMaG5ZcUpWRjZvUDg3RzRiMWZxSmF1a1ZRVUh2R09ieVJkejVvQ3J1V2g0cENaeVdJZ2IxeUlSQ3VERHc9PQo="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OHFOZWE2amY2cUhDeHA0STRPM1Jzb1JySlBFRmR0TGVSQm1hRWNyWmJ6K2dmaEMrYlVJd0IvaUlpZmlTVWs0cEZOWWxpY1RqSktYMWl3dzV5WWR3TGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTc0NTMwCWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE3M194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNzMKbTM0THBkaXNRdlpHVG0wejFwdHJlbTNMZVlNR2srejNONHRUdmlzVVhlSzZLcTdwWUZ6eTFkeis2V1hXUUNNVFJIdno3SXF3MU5IbDFvSVNLenVwQ1E9PQo=",
+      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.173/Cale-AI-Workbench-light-Setup.exe"
     }
   }
 }
