@@ -1,11 +1,11 @@
 {
-  "version": "0.24.141",
-  "pub_date": "2026-11-29T06:32:41Z",
-  "notes": "Video Studio can finish HD phone shots faster on a 12 GB RTX 3060. A five-second continuation saved about three seconds during decoding in our Windows test. If GPU memory gets tight, Workbench retries that step using smaller tiles and reuses the generated shot.\n\nPreparing video references and audio now avoids unnecessary memory copies. Workbench also skips writing conditioning data that exceeds its cache budget.\n\nSource commit 7749df1606b63849b22160064a849f7b73447feb.\n",
+  "version": "0.24.142",
+  "pub_date": "2026-11-29T07:04:15Z",
+  "notes": "Cale AI Workbench 0.24.142 improves music-video shot planning and vocal timing. Dashboard shots can stay locked while a later shot pans or cuts to another performer. Instrumental openings and endings receive rest directions, and scenery-only shots omit singer guidance. Make HD reuses approved audio. Long recordings now use a single bounded-memory pass for vocal timing.\n\nSource commit b98ebd8 on development/rust-workbench-080-20261115. On a three-minute local recording the vocal analysis median decreased from 52 ms to 23 ms, with identical interval lists in eight matched trials. This measures audio analysis only.\r\n",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OHNvRkM1dmF1N09Nbk1pSjZOd2pmMHNUdGMzazRzZDl0QW5DSk83V1h5M2diRVZwWmdudURnUXY4MWdhbVM2Z3Q2aG1uY3RVU203Z0dadFl2TmJmakEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTMzODkyCWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE0MV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNDEKeDhCUWw2VGtCMlROaFVUNUhHSW9uZFVsNExSYWI2cWw3M2lTTkZBSklvMXBVaWIybUhBdERHSTZXMUQvSjAzVFJ5eGFxWkc2ODNKaFRYWlZNbU0yRFE9PQo=",
-      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.141/Cale-AI-Workbench-light-Setup.exe"
+      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.142/Cale-AI-Workbench-light-Setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OG41YXJUT01DQjg3dlJzbVdTSDd3ZWJSM05tNUZsb0d1SHpyQ1JMcHorVXY4UUpoZTBUQmhBUmlCVlEwZUhQbnc5VHFNR0hyTm1reDJ1TjRVS2ZOK2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTM1NzkxCWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE0Ml94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xNDIKb1BOdzcyODNvL0tkN2U4WGkvbXlOL0E2VGk0eUs1WFlCR2pjREZsaExtLytWajJCcFFjN1pOWmt5NTd5WlBSNDgvN1RaOTVLN3FyaEQwOGZYM1NFQnc9PQo="
     }
   }
 }
