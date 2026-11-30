@@ -1,11 +1,11 @@
 {
-  "version": "0.24.186",
-  "pub_date": "2026-11-29T22:40:42Z",
-  "notes": "Cale checks the generated reference for a portrait drummer cutaway before animating it. If the face is missing, Cale tries a second image and caches the accepted replacement. Explicit framing such as a close-up of the snare or a rear view still takes priority.\n\nSource commit 10a5053201777b839d20763c1bcf4836875c1fee.\r\n\nContinue also recognizes saved draft project folders when Windows returns an equivalent path.\r\n",
+  "version": "0.24.188",
+  "pub_date": "2026-11-30T00:21:07Z",
+  "notes": "Music videos made from kept recordings can use a tighter shot of the same singer when the first labeled chorus begins. Cale aligns the supplied lyrics with the recording. Explicit shot directions and instrumental cutaways still take priority. Reusing the opening portrait for the closer shot also avoids generating a second singer image for that cut.\n\nSource commit 6e361a4a266e65bd7fdb9c40dd9b06b5e51d03b8.\r\n",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.186/Cale-AI-Workbench-light-Setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OHBaYzZleUJNWFU4ZGpCbVorMC9KdjlJYzB2bWZPb1EvSjJSdFdXVm9FQ081OFVBRU92SVRDbWNkc2w1aU5MdFAyZHQyaCtSMXV4dmtyZHpGam1KdEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTkwOTMxCWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE4Nl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xODYKL3lFRDFPZUs1VllxTkQrUElHK2pXeTkvVHZzTzc2YVdwTjhFMEloN1BCWUxVNFY3cXExRUZjT0NXOTc0L0hjdll3RDY2WEJmNzVyWHFaZWtpaHU4RHc9PQo="
+      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.188/Cale-AI-Workbench-light-Setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OGdNMElGTkhrOW5QSFJhcnhsZ3pOUCtrcDNFTlVPQzh6NzRxS3c4UnI3aGJuV0FYZXA1SFhpZktPSnFtdHU0M2RmamwyOHAzdVBPYmU4QVkwY1l5WXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTk3MDgwCWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE4OF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xODgKTDZ6cS9rMUZjVWUrOGEzREJkUjNiMXBDK3ZqM2hldTFGOTI5NmNhTFpIdklpTW1ibjRIWWFFMm1kbDlEc3RBQTJ4b2JDOWJjVFlQK1hGRVJXWVdKQ3c9PQo="
     }
   }
 }
