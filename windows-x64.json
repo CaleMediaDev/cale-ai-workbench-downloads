@@ -1,11 +1,11 @@
 {
-  "version": "0.24.190",
-  "pub_date": "2026-11-30T02:37:53Z",
-  "notes": "Video Studio can research a public topic for documentary narration and show the selected passages at audio review. Check each claim before approving the take. Geographic inserts follow the spoken cues, including a Great Lakes overview and a cross-section for glacial erosion and basin filling. The local narrator retries repeated lines. Video Studio also explains how to import linked recordings.\n\nSource revision 1f0f030 on development/rust-workbench-080-20261115. A 12-second development render completed with narration and a map. The updated two-insert sequence passed planning tests; the new cross-section was rendered separately.\r\n",
+  "version": "0.24.191",
+  "pub_date": "2026-11-30T05:07:46Z",
+  "notes": "Cale can now illustrate an entire documentary when its narration is covered by available maps and diagrams. An overview of the Great Lakes keeps the region together, and an individual lake can have its own shot.\n\nDocumentary narration can research two requested topics and keeps each recording aligned to its scene. Before recording, Cale checks the requested subject, explicitly assigned names, and the number of words that fit the available time.\n\nOn an RTX 3060, the development build prepared the audio preview in 108 seconds and rendered a 12-second illustrated documentary in 19.3 seconds after approval. Its second spoken sentence began at 6.1 seconds against a six-second map cue.\n\nSource commit: 950df17df1d6bd14f9a08da42e15300201ca2cd0\r\nWindows installer SHA-256: 309d8180f0fe6a2fe408a00097a14ed1f47167150c05537b1008d9a9dd886bb9\r\n",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OHZacFhyMUJZUnNSSDJXOU84VmtHTnNONDJORXFmNmNnYlFmY21Tb1pFUUVtMC9qOGhVUkdxL0lKbitrLzcvdDZzNGdrc1NTY2NaZjBjKzFUci83L0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDA2MDk5CWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE5MF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xOTAKUEo5b25mdHlCTWd6MEdkb01oOG5TM25NWU14RHl5MU9FZTAxcjM1UWtTUzcySjBEcDBNSm92WVRwSGVlNUVnb2I2QlArYStBMEQ2UFVCbytsa0M0QVE9PQo=",
-      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.190/Cale-AI-Workbench-light-Setup.exe"
+      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.191/Cale-AI-Workbench-light-Setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OHYyNkRXVHdtVzFWc2VuZFRWdnRLQzF2WDZneWxHYjdpdHJCUFZ2QlJ2WnlFWkwxdzRGRWVEeDZ0bTRwVjJQNGdqemFzYzFycmFnTytRQ0VSU2ZYY0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDE1MTcxCWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE5MV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xOTEKWWlvL2UvVUpRN2w3clZ3M0cxMXV4a0xzVFh0cWNsRWJlRysrMC9GTmpCbFU2dDJUeFBzV1pNeHpUV0FNSWVYMHRDQ09BMDdNWkVmeFdrOWs1SHk4RFE9PQo="
     }
   }
 }
