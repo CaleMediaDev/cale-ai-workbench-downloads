@@ -1,11 +1,11 @@
 {
-  "version": "0.24.188",
-  "pub_date": "2026-11-30T00:21:07Z",
-  "notes": "Music videos made from kept recordings can use a tighter shot of the same singer when the first labeled chorus begins. Cale aligns the supplied lyrics with the recording. Explicit shot directions and instrumental cutaways still take priority. Reusing the opening portrait for the closer shot also avoids generating a second singer image for that cut.\n\nSource commit 6e361a4a266e65bd7fdb9c40dd9b06b5e51d03b8.\r\n",
+  "version": "0.24.189",
+  "pub_date": "2026-11-30T01:01:11Z",
+  "notes": "Cale can time a chorus camera change to the nearest video frame. Camera changes requested at an exact second keep their timing. Source commit 1f6967c3ae36a4ba2c70ccab4af4e89e8301a49b.",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.188/Cale-AI-Workbench-light-Setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OGdNMElGTkhrOW5QSFJhcnhsZ3pOUCtrcDNFTlVPQzh6NzRxS3c4UnI3aGJuV0FYZXA1SFhpZktPSnFtdHU0M2RmamwyOHAzdVBPYmU4QVkwY1l5WXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTk3MDgwCWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE4OF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xODgKTDZ6cS9rMUZjVWUrOGEzREJkUjNiMXBDK3ZqM2hldTFGOTI5NmNhTFpIdklpTW1ibjRIWWFFMm1kbDlEc3RBQTJ4b2JDOWJjVFlQK1hGRVJXWVdKQ3c9PQo="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OHMvL0hWeXFINGdxcmZnUEl1dHhJWk84TjRhMitlN3hWMWtIWklIb0dCc01CMnpuRXd5QkgxOU42YVV1R3B6dmt3Z01YT21Pdk1rRkszaVpTaXdEcmdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTk5Njc1CWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjE4OV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xODkKMEk2Zis4MGgrYVJHTDJQQS8vMTBEaE9sTFdWenZxUDFLNENRZ2hEdWNVRjNvOW16LzFad1M4U0llbzVtNEpCVVlXWUNFenBNN2pFZUZMZzlJRHA5Q2c9PQo=",
+      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.189/Cale-AI-Workbench-light-Setup.exe"
     }
   }
 }
