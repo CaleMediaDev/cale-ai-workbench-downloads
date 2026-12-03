@@ -1,0 +1,324 @@
+# Template only: copy into the public repository after owner review.
+name: Complete delivery
+on:
+  workflow_dispatch:
+    inputs:
+      draft_tag:
+        description: Existing draft release tag
+        required: true
+        type: string
+      preparation_asset:
+        description: Encrypted preparation asset name
+        required: true
+        default: cale-delivery-preparation.cale-prep
+        type: string
+      operation:
+        description: Read-only first-part probe or complete encrypted production
+        required: true
+        default: probe
+        type: choice
+        options:
+          - probe
+          - produce
+permissions:
+  contents: write
+concurrency:
+  group: complete-delivery-${{ github.repository }}-${{ inputs.draft_tag }}
+  cancel-in-progress: false
+jobs:
+  delivery:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - name: Prepare generic bootstrap
+        shell: bash
+        run: |
+          set -euo pipefail
+          umask 077
+          mkdir -p "$RUNNER_TEMP/cale-delivery"
+          if ! python3 -I -c 'import cryptography' >/dev/null 2>&1; then
+            if ! python3 -I -m pip install --disable-pip-version-check --no-input --index-url https://pypi.org/simple cryptography==46.0.3 >"$RUNNER_TEMP/cale-delivery/bootstrap-install.log" 2>&1; then
+              echo 'Bootstrap dependency preparation failed.'
+              exit 1
+            fi
+          fi
+      - name: Build encrypted delivery
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CALE_DELIVERY_PREP_KEY: ${{ secrets.CALE_DELIVERY_PREP_KEY }}
+          DRAFT_TAG: ${{ inputs.draft_tag }}
+          PREPARATION_ASSET: ${{ inputs.preparation_asset }}
+          DELIVERY_OPERATION: ${{ inputs.operation }}
+        run: |
+          set -euo pipefail
+          umask 077
+          python3 -B - <<'PY'
+          """Generic workflow bootstrap. Never run against production during template checks.
+          
+          CALEPREP1: magic(9) + nonce-prefix(8), then little-endian uint32 N and
+          AES256-GCM ciphertext/tag(N+16). Nonce = prefix + uint32 frame counter.
+          AAD = header + uint32 counter + uint32 N. Counter starts at zero. Frames
+          contain at most 4 MiB. A mandatory authenticated N=0 frame ends the file;
+          no trailing bytes are permitted. The environment key is base64 of 32 bytes.
+          """
+          import base64
+          import contextlib
+          import hashlib
+          import json
+          import os
+          from pathlib import Path, PurePosixPath
+          import re
+          import shutil
+          import stat
+          import struct
+          import subprocess
+          import sys
+          import traceback
+          import zipfile
+          
+          from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+          
+          MAGIC = b'CALEPREP1'
+          FRAME = 4 * 1024 * 1024
+          RESERVE = 2 * 1024**3
+          
+          
+          def exact(source, size):
+              value = source.read(size)
+              if len(value) != size:
+                  raise ValueError('Encrypted preparation is incomplete')
+              return value
+          
+          
+          def decrypt(source, target, key):
+              """Authenticate frames; caller must not extract until this returns."""
+              header = exact(source, len(MAGIC) + 8)
+              if not header.startswith(MAGIC) or len(key) != 32:
+                  raise ValueError('Encrypted preparation header or key differs')
+              cipher = AESGCM(key)
+              counter = 0
+              while True:
+                  length_bytes = exact(source, 4)
+                  length = struct.unpack('<I', length_bytes)[0]
+                  if length > FRAME:
+                      raise ValueError('Encrypted preparation frame exceeds its bound')
+                  ordinal = struct.pack('<I', counter)
+                  clear = cipher.decrypt(header[-8:] + ordinal, exact(source, length + 16),
+                                         header + ordinal + length_bytes)
+                  if length == 0:
+                      if source.read(1):
+                          raise ValueError('Encrypted preparation has trailing data')
+                      return
+                  target.write(clear)
+                  counter += 1
+                  if counter >= 2**32:
+                      raise ValueError('Encrypted preparation has too many frames')
+          
+          
+          def encrypt(source, target, key, nonce_prefix=None):
+              """Same framing for diagnostics, always with a fresh random prefix."""
+              prefix = nonce_prefix if nonce_prefix is not None else os.urandom(8)
+              if len(prefix) != 8 or len(key) != 32:
+                  raise ValueError('Invalid preparation encryption input')
+              header = MAGIC + prefix
+              target.write(header)
+              cipher = AESGCM(key)
+              counter = 0
+              while True:
+                  clear = source.read(FRAME)
+                  length_bytes = struct.pack('<I', len(clear))
+                  ordinal = struct.pack('<I', counter)
+                  target.write(length_bytes)
+                  target.write(cipher.encrypt(prefix + ordinal, clear, header + ordinal + length_bytes))
+                  if not clear:
+                      return
+                  counter += 1
+                  if counter >= 2**32:
+                      raise ValueError('Preparation has too many frames')
+          
+          
+          def extract_preparation(archive_path, destination):
+              with zipfile.ZipFile(archive_path) as archive:
+                  rows = archive.infolist()
+                  if len(rows) > 32 or sum(row.file_size for row in rows) > 2_000_000_000:
+                      raise ValueError('Preparation extraction exceeds its bound')
+                  seen = set()
+                  for row in rows:
+                      relative = PurePosixPath(row.filename)
+                      mode = row.external_attr >> 16
+                      if (relative.is_absolute() or '..' in relative.parts or '\\' in row.filename
+                              or ':' in row.filename or not relative.parts
+                              or relative.parts[0] not in ('PRIVATE', 'tools')
+                              or row.filename in seen or stat.S_ISLNK(mode)):
+                          raise ValueError('Unsafe preparation member')
+                      seen.add(row.filename)
+                      target = destination.joinpath(*relative.parts)
+                      if row.is_dir():
+                          target.mkdir(parents=True, exist_ok=True)
+                          continue
+                      target.parent.mkdir(parents=True, exist_ok=True)
+                      with archive.open(row) as source, target.open('xb') as output:
+                          os.chmod(target, 0o600)
+                          shutil.copyfileobj(source, output, FRAME)
+              for name in ('private-manifest.json', 'bundle.key', 'payload-source-coverage.json',
+                           'supplement.zip', 'invocation.json'):
+                  if not (destination / 'PRIVATE' / name).is_file():
+                      raise ValueError('Preparation is missing a required private input')
+              if not (destination / 'tools/stream-complete-delivery.py').is_file():
+                  raise ValueError('Preparation is missing its producer')
+          
+          
+          def main():
+              os.umask(0o077)
+              stage = Path(os.environ['RUNNER_TEMP']) / 'cale-delivery'
+              stage.mkdir(mode=0o700, exist_ok=True)
+              key = base64.b64decode(os.environ.pop('CALE_DELIVERY_PREP_KEY'), validate=True)
+              if len(key) != 32:
+                  raise ValueError('Preparation secret must decode to 32 bytes')
+              repo = os.environ['GITHUB_REPOSITORY']
+              tag = os.environ['DRAFT_TAG']
+              asset_name = os.environ['PREPARATION_ASSET']
+              operation = os.environ['DELIVERY_OPERATION']
+              if not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9._/-]{0,120}', tag):
+                  raise ValueError('Invalid draft tag')
+              if not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9._-]{0,150}', asset_name):
+                  raise ValueError('Invalid preparation asset name')
+              if operation not in ('probe', 'produce'):
+                  raise ValueError('Invalid delivery operation')
+              child_env = dict(os.environ)  # The preparation secret has already been removed.
+              log_path = stage / 'private-bootstrap.log'
+              success = False
+              with log_path.open('a', encoding='utf-8') as log:
+                  def command(argv, capture=False):
+                      result = subprocess.run(argv, cwd=stage, env=child_env, text=True,
+                                              stdout=subprocess.PIPE if capture else log, stderr=log)
+                      if result.returncode:
+                          raise RuntimeError('A delivery subprocess did not complete')
+                      return result.stdout if capture else None
+          
+                  def draft_assets():
+                      value = json.loads(command(['gh', 'release', 'view', tag, '--repo', repo,
+                                                  '--json', 'isDraft,assets'], capture=True))
+                      if value.get('isDraft') is not True:
+                          raise ValueError('Delivery requires an existing draft release')
+                      return value['assets']
+          
+                  def upload(path):
+                      # Reconcile existing assets by identity; never clobber a different one.
+                      digest = hashlib.sha256(path.read_bytes()).hexdigest()
+                      rows = [row for row in draft_assets() if row['name'] == path.name]
+                      if not rows:
+                          try:
+                              command(['gh', 'release', 'upload', tag, str(path), '--repo', repo])
+                          except RuntimeError:
+                              pass  # An uncertain response must be reconciled, not blindly replayed.
+                          rows = [row for row in draft_assets() if row['name'] == path.name]
+                      if (len(rows) != 1 or rows[0]['size'] != path.stat().st_size
+                              or rows[0].get('digest') != 'sha256:' + digest):
+                          raise ValueError('A release asset does not match its local identity')
+          
+                  with contextlib.redirect_stdout(log), contextlib.redirect_stderr(log):
+                      try:
+                          if shutil.disk_usage(stage).free < 13_000_000_000:
+                              raise OSError('Delivery needs its bounded working space plus reserve')
+                          rows = [row for row in draft_assets() if row['name'] == asset_name]
+                          if len(rows) != 1 or not 0 < rows[0]['size'] <= 2_000_000_000:
+                              raise ValueError('Preparation asset is missing or exceeds its bound')
+                          encrypted = stage / asset_name
+                          command(['gh', 'release', 'download', tag, '--repo', repo,
+                                   '--pattern', asset_name, '--dir', str(stage)])
+                          clear_zip = stage / 'private-preparation.zip'
+                          with encrypted.open('rb') as source, clear_zip.open('xb') as target:
+                              decrypt(source, target, key)
+                          extracted = stage / 'prepared'
+                          extracted.mkdir(mode=0o700)
+                          extract_preparation(clear_zip, extracted)
+                          encrypted.unlink()
+                          clear_zip.unlink()  # No ZIP copy remains while fetching source inputs.
+                          private = extracted / 'PRIVATE'
+                          invocation = json.loads((private / 'invocation.json').read_text(encoding='utf-8-sig'))
+                          if not re.fullmatch(r'[0-9a-fA-F]{32}', invocation['nonceHex']):
+                              raise ValueError('Persisted delivery nonce differs')
+                          argv = [sys.executable, '-B', str(extracted / 'tools/stream-complete-delivery.py'),
+                                  '--manifest', str(private / 'private-manifest.json'),
+                                  '--key-file', str(private / 'bundle.key'),
+                                  '--source-map', str(private / 'payload-source-coverage.json'),
+                                  '--supplement', str(private / 'supplement.zip'),
+                                  '--source-cache', str(stage / 'cache'),
+                                  '--output-root', str(stage / 'parts'),
+                                  '--receipt', str(private / 'cloud-receipt.json'),
+                                  '--nonce-hex', invocation['nonceHex'],
+                                  '--publisher-key', invocation['publisherKey'],
+                                  '--gh', 'gh', '--repo', repo, '--tag', tag, '--remove-uploaded-parts']
+                          if operation == 'probe':
+                              argv += ['--prepare-only-first-part', '--probe-receipt', str(private / 'probe.json')]
+                          with (stage / 'private-producer.log').open('w', encoding='utf-8') as producer_log:
+                              result = subprocess.run(argv, cwd=extracted, env=child_env,
+                                                      stdout=producer_log, stderr=subprocess.STDOUT)
+                          if result.returncode:
+                              raise RuntimeError('The delivery producer did not finish')
+                          if operation == 'probe':
+                              proof = json.loads((private / 'probe.json').read_text(encoding='utf-8'))
+                              if (proof.get('status') != 'first_part_verified'
+                                      or proof.get('remoteDraftAssetMatched') is not True
+                                      or proof.get('uploadsPerformed') != 0
+                                      or not re.fullmatch(r'Cale-AI-Workbench-Full\.\d{4}\.cale-part', proof.get('name', ''))
+                                      or not re.fullmatch(r'[0-9a-f]{64}', proof.get('sha256', ''))
+                                      or type(proof.get('bytes')) is not int or not 0 < proof['bytes'] <= 1_900_000_000):
+                                  raise ValueError('The probe proof is not public-safe')
+                              public_proof = {name: proof[name] for name in (
+                                  'status', 'name', 'bytes', 'sha256', 'remoteDraftAssetMatched', 'uploadsPerformed')}
+                              proof_path = stage / 'cloud-probe.json'
+                              proof_path.write_text(json.dumps(public_proof, indent=2) + '\n', encoding='utf-8')
+                              upload(proof_path)
+                          success = True
+                      except Exception:
+                          traceback.print_exc(file=log)
+                      finally:
+                          # Only selected diagnostics are included, never private inputs or keys.
+                          log.flush()
+                          diagnostic_zip = stage / 'private-diagnostics.zip'
+                          run = os.environ['GITHUB_RUN_ID'] + '-' + os.environ['GITHUB_RUN_ATTEMPT']
+                          encrypted_diagnostic = stage / ('cloud-diagnostics-' + run + '.cale-prep')
+                          try:
+                              with zipfile.ZipFile(diagnostic_zip, 'x', compression=zipfile.ZIP_DEFLATED) as archive:
+                                  for path in (log_path, stage / 'private-producer.log', stage / 'bootstrap-install.log',
+                                               stage / 'prepared/PRIVATE/cloud-receipt.json',
+                                               stage / 'prepared/PRIVATE/probe.json'):
+                                      if path.is_file():
+                                          archive.write(path, arcname=path.name)
+                              with diagnostic_zip.open('rb') as source, encrypted_diagnostic.open('xb') as target:
+                                  encrypt(source, target, key)
+                              diagnostic_zip.unlink()
+                              upload(encrypted_diagnostic)
+                          except Exception:
+                              success = False
+                              traceback.print_exc(file=log)
+              print('Delivery completed.' if success else 'Delivery did not finish; inspect encrypted diagnostics.')
+              return 0 if success else 1
+          
+          
+          if __name__ == '__main__':
+              try:
+                  raise SystemExit(main())
+              except Exception:
+                  # Pre-key/bootstrap errors cannot safely publish diagnostics.
+                  print('Delivery bootstrap did not finish. Check the preparation and secret configuration.')
+                  raise SystemExit(1)
+          PY
+      - name: Remove private working files
+        if: always()
+        shell: bash
+        run: |
+          python3 -I - <<'PY'
+          import os
+          from pathlib import Path
+          import shutil
+          root = Path(os.environ['RUNNER_TEMP']).resolve(strict=True)
+          stage = root / 'cale-delivery'
+          if stage.is_symlink() or stage.resolve().parent != root:
+              raise SystemExit('Working directory ownership check failed.')
+          if stage.exists():
+              shutil.rmtree(stage)
+          PY
