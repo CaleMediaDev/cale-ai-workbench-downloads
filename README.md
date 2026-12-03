@@ -4,7 +4,7 @@
 
 **Cognitive Autonomous Learning Engine** by Cale Media. A free Windows workbench for making music, videos, images and 3D models on your own PC.
 
-**[Download for Windows x64](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/latest/download/Cale-AI-Workbench-light-Setup.exe)** · [Release notes and checksums](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/latest)
+**[Download for Windows x64](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.197/Cale-AI-Workbench-Full-Setup.exe)** · [Release notes and checksums](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/tag/rust-v0.24.197)
 
 ## Last Light at the Rink
 
@@ -54,6 +54,6 @@ The player streams a smaller web copy. Render time varies with the scene, settin
 
 ## Install
 
-Run the Windows x64 installer and open **Cale AI Workbench**. Download the studio models during setup for local creation. Existing Rust installations receive signed updates in place.
+Run **Full Setup**. It automatically downloads and prepares the local engines, models, creative studios and device support, with animated progress. Cale opens when setup finishes. Allow time and space for the full package; no manual model installation is needed.
 
 [Support development on Venmo](https://venmo.com/u/tahoecale) · [Cale Media](https://calemedia.com/cale-ai-workbench-white-paper/) · [Contact](https://calemedia.com/contact/)
