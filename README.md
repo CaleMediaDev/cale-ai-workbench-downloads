@@ -4,7 +4,7 @@
 
 **Cognitive Autonomous Learning Engine** by Cale Media. A free Windows workbench for making music, videos, images and 3D models on your own PC.
 
-**[Download for Windows x64](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.200/Cale-AI-Workbench-Full-Setup.exe)** · [Release notes and checksums](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/tag/rust-v0.24.200)
+**[Download for Windows x64](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.201/Cale-AI-Workbench-Full-Setup.exe)** · [Release notes and checksums](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/tag/rust-v0.24.201)
 
 ## Last Light at the Rink
 
