@@ -1,11 +1,11 @@
 {
-  "version": "0.24.217",
-  "pub_date": "2026-12-04T10:11:52Z",
-  "notes": "Fix Full Setup stopping while unpacking the setup runtime on a fresh Windows PC. The installer now uses Cale’s native extractor for long paths and keeps verified downloads for retry.\r\n\r\nLater archive extraction also uses short temporary filenames to avoid exceeding Windows’ filename limit during staging.\r\n\r\nCopied error reports now include the known setup stage and diagnostic-log location. Runtime preparation also preserves actionable storage and download reasons.\r\n\r\nThis update preserves existing projects, recordings and model files. It does not change generation quality or model settings.\r\n\r\nBuild source:\r\n21c5ae06a80c585d72b91583c9fc6fb4cc158c67.\r\n",
+  "version": "0.24.219",
+  "pub_date": "2026-12-04T11:43:44Z",
+  "notes": "Fix Android setup failing while unpacking its tools when Windows' path limit is reached. Temporary extraction now uses shorter paths while preserving the verified tool contents.\n\nIf a setup child program fails, its underlying error is now retained in the private installation log instead of leaving only an exit-status message. Copied error reports identify the relevant log and setup stage.\n\nAlso includes setup progress labels and reuse of verified Android preparation before reserving fresh installation space. Existing projects, recordings, models and verified setup downloads are kept.\n\nBuild source:\nb1bce58566b095ee500dbd49d4b29a7bc0614867.\r\n",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OHRta2lmeEEvbEFzZm1QRzNTZEVXaHlOS25kZHJxWGQxSzNEemo5ZWdvckk3aUFaZkNDS05BNHgvZE5wY3Y1QlFpQ1U4cXN5OVdGemNoNzNFd3ZUVGdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzc4NzA1CWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjIxN194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4yMTcKb2V1SUtJeEg3TVE4M1VxZENQOWVVK2NCeENNK3NvTXFFR2QvdGM5SWxyUjY5VnB5VjZRRnVmc1VreTZyNTlZcHdlVFBEaVdQOTZPa3JxMFBtVnljRHc9PQo=",
-      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.217/Cale-AI-Workbench-light-Setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OGhCa08zNi9CS0VZRm5XUnNJbi9OeXlvcjdaekZxUzJmbzRFYkR6ODRPNk5kUGVHVjJBWDZORDJTbGdjUUN1Q3h4OWpmL0xVdzVzRFV3Y25adlpQb1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzg0MjUyCWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjIxOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4yMTkKb0VKVEV4T0JObTA2dXFWYUxsdDFKRnhWTHg1WlNkV0s4SmI4UEsya3JRMjg4S3JYbHVqOGpkblhXNWY3a0VhTkRTZWFhWDdLTW15MjFob1BHalNZQ1E9PQo=",
+      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.219/Cale-AI-Workbench-light-Setup.exe"
     }
   }
 }
