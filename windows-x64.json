@@ -1,11 +1,11 @@
 {
-  "version": "0.24.219",
-  "pub_date": "2026-12-04T11:43:44Z",
-  "notes": "Fix Android setup failing while unpacking its tools when Windows' path limit is reached. Temporary extraction now uses shorter paths while preserving the verified tool contents.\n\nIf a setup child program fails, its underlying error is now retained in the private installation log instead of leaving only an exit-status message. Copied error reports identify the relevant log and setup stage.\n\nAlso includes setup progress labels and reuse of verified Android preparation before reserving fresh installation space. Existing projects, recordings, models and verified setup downloads are kept.\n\nBuild source:\nb1bce58566b095ee500dbd49d4b29a7bc0614867.\r\n",
+  "version": "0.24.220",
+  "pub_date": "2026-12-04T13:06:43Z",
+  "notes": "Keep the local coding worker's observed context stable between tool steps, reducing avoidable rewrites of earlier input during long work sessions.\n\nBefore using an extended context, the already-owned runtime checks its actual token count with the full original reply allowance reserved. If it will not fit, the worker selects its normal compact context before generation. Saved history, file checks, selected profiles and reply limits are preserved.\n\nFocused source checks and real native-token admission/rollover checks passed. End-to-end task completion and elapsed-time improvements remain separately qualified; the token-prefix comparison is not a measured speedup.\n\nBuild source:\n7287b8edd03706c756e1d0f45271056a4063c05d.\n",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OGhCa08zNi9CS0VZRm5XUnNJbi9OeXlvcjdaekZxUzJmbzRFYkR6ODRPNk5kUGVHVjJBWDZORDJTbGdjUUN1Q3h4OWpmL0xVdzVzRFV3Y25adlpQb1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzg0MjUyCWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjIxOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4yMTkKb0VKVEV4T0JObTA2dXFWYUxsdDFKRnhWTHg1WlNkV0s4SmI4UEsya3JRMjg4S3JYbHVqOGpkblhXNWY3a0VhTkRTZWFhWDdLTW15MjFob1BHalNZQ1E9PQo=",
-      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.219/Cale-AI-Workbench-light-Setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OGhSUUdaOEJ0U2hDY2o0NjcvSVZaNDh5bkcxQmpuS1VPMWZmSEtmTVdobE5uTzgza3cwa3hTd3crcGtvVjFCNnByMGFWbFlMSUZ6c1pmTitscDJCK3dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzg4OTYwCWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjIyMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4yMjAKWFNWQ3hMV005QS8xbUNlaEkvUSt1RkJrSnVnYnpiME0yMjAzeFA3VTRVUHhoQ21kcWdkRXlENmVEdmZxNGZldHlEL0cwc21LcTlJYWFkeHg0ZE9JQUE9PQo=",
+      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.220/Cale-AI-Workbench-light-Setup.exe"
     }
   }
 }
