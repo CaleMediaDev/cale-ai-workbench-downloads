@@ -1,59 +1,51 @@
 <img src="docs/stills/cale-mark.webp" width="64" alt="Cale Media">
 
-# C.A.L.E.
+# Cale AI Workbench — start with Chat
 
-**Cognitive Autonomous Learning Engine** by Cale Media. A free Windows workbench for making music, videos, images and 3D models on your own PC.
+The next Windows download starts with **Cale Chat**, its local AI files and a
+browser Cale can automate. Build and preview projects from the conversation.
+Creative studios and device tools are separate additions.
 
-**[Download for Windows x64](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/latest/download/Cale-AI-Workbench-Full-Setup.exe)** · [Release notes and checksums](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/latest)
+**The new Chat-first installer is still being tested and is not published yet.**
+The currently published **0.24.220** installers are the earlier full Workbench
+setup. Their `Full` and `light` filenames do not make them Chat-first downloads.
 
-## Last Light at the Rink
+[View the earlier full Workbench release](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/tag/rust-v0.24.220) · [Release history](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases)
+
+## What the Chat-first release will install
+
+- Cale Chat, saved conversations, local projects and previews.
+- The local AI files needed for chat, project work and memory; model selection is automatic.
+- Browser tools for working with web pages from Chat.
+
+The core AI files are about **4.6 GB**, downloaded during first setup. Optional
+Images, Video, Android, Music, 3D and Home/device packages will have their own
+Install buttons and download requirements. They are not part of the initial
+Chat download. These optional installation flows are still being qualified.
+
+The requested Qwen4-35B-A3B advanced coding upgrade is under review. It is not
+installed, selected as the default or qualified by this release preparation.
+
+GPU acceleration is also a separate optional download, currently about **917 MB**
+for compatible NVIDIA PCs. Chat can use the processor while that package is
+being installed. No separate Ollama service is needed by the new Chat core.
+
+This page will link the actual Chat installer after its Windows installation
+and feature checks pass. The earlier release remains available for rollback;
+its files have not been renamed or relabeled as Chat.
+
+## An earlier studio project
+
+*Last Light at the Rink* was made with an earlier, fully prepared Workbench
+installation. It is a creative example, not a first-run Chat installation test.
 
 [![Play Last Light at the Rink with sound](docs/stills/play-last-light.jpg)](https://calemediadev.github.io/cale-ai-workbench-downloads/films/last-light-at-the-rink.mp4)
 
-**[Play the 1-minute film](https://calemediadev.github.io/cale-ai-workbench-downloads/films/last-light-at-the-rink.mp4)** · [Open the screening room](https://calemediadev.github.io/cale-ai-workbench-downloads/#watch)
+**[Play the one-minute film](https://calemediadev.github.io/cale-ai-workbench-downloads/films/last-light-at-the-rink.mp4)** · [Open the player](https://calemediadev.github.io/cale-ai-workbench-downloads/#watch)
 
-<details>
-<summary>Play inside GitHub</summary>
+The featured 60-second master was rendered at 864 × 1536 and 24 fps on an RTX
+3060 12 GB / Ryzen 9 5900X in 2 hr 25 min 45 sec. This is an earlier studio
+measurement; it does not describe Chat installation time or CPU-only performance.
 
-https://github.com/user-attachments/assets/adcb5622-1e79-40b4-ba0b-2d1599f1bdc2
-
-</details>
-
-## One prompt, one finished music video
-
-Once the studios are set up, describe the song, the scene and the length in a single prompt.
-
-> Make a one-minute rock music video. A singer performs at a roller rink with a live band. Start on the first sung line and hold one camera angle.
-
-Press **Generate**. Video Studio makes the soundtrack, renders the sections, joins them and exports a single MP4. There’s no timeline to assemble or clips to stitch by hand.
-
-### Performance on the home PC
-
-| Featured master | Measured result |
-| --- | --- |
-| Hardware | NVIDIA GeForce RTX 3060 with 12 GB of VRAM · AMD Ryzen 9 5900X |
-| Picture | 864 × 1536 portrait · 24 fps · 1,440 frames |
-| Duration | 60 seconds with vocals and band |
-| Full-minute master render | 2 hr 25 min 45 sec on this PC |
-
-The player streams a smaller web copy. Render time varies with the scene, settings and hardware.
-
-## Inside Workbench
-
-| Music Studio | Image Studio |
-| --- | --- |
-| [![Create Song on the tape machine](docs/studios/music.jpg)](docs/studios/music.jpg) | [![Image Studio with a ceramic teapot preview](docs/studios/images.jpg)](docs/studios/images.jpg) |
-| Write a song and choose its length and vocals. | Generate artwork and review the result. |
-| **3D Studio** | **Browser** |
-| [![Sculptor’s Bench showing a red panda model](docs/studios/3d.jpg)](docs/studios/3d.jpg) | [![Signed-out Google homepage inside Workbench](docs/studios/browser.jpg)](docs/studios/browser.jpg) |
-| Create from a prompt or reference image. | Read and work with pages inside C.A.L.E. |
-
-**Chat** · Conversations, saved files and local projects in one place.
-
-[![The local Chat workspace](docs/studios/chat.jpg)](docs/studios/chat.jpg)
-
-## Install
-
-Run **Full Setup**. It automatically downloads and prepares the local engines, models, creative studios and device support, with animated progress. Cale opens when setup finishes. Allow time and space for the full package; no manual model installation is needed.
 
 [Support development on Venmo](https://venmo.com/u/tahoecale) · [Cale Media](https://calemedia.com/cale-ai-workbench-white-paper/) · [Contact](https://calemedia.com/contact/)
