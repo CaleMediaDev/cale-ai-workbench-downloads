@@ -1,11 +1,11 @@
 {
-  "version": "0.24.222",
-  "pub_date": "2026-12-06T07:54:34Z",
-  "notes": "C.A.L.E: automatic compatible graphics setup, Vulkan support and Check for updates with saved automatic-check preference. Full app with Chat/local AI/browser first and optional studios/devices. Build source: e58cb2c4a8f96d1f076779bf7369000fb8207193.",
+  "version": "0.24.228",
+  "pub_date": "2026-12-06T20:58:55Z",
+  "notes": "C.A.L.E 0.24.228 fixes first-Try preview layout timing, false stale-check status for unchanged projects, and form submission support in isolated previews. Full app with Chat/browser first, optional features and separate 35B coding setup. Build source: 4fed0f32a521d00b03e6930a32b1d2306ac2b32c.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTENIa2pKdkJMNTVuT1RRMHZnclRLSXhoR05WdzcycW53MkNGU2Y5eWJGL3hpMy9xL2kyekwyU0UrMnVGcmhzdXh4amhvSVBYVUVlMW1DSklSYnZsWFV0bzUzSDA2Mnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTQyNTcxCWZpbGU6Qy5BLkwuRV8wLjI0LjIyMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4yMjIKQzVwc3RWWWlCSmxDcGl1ampCWDZEWCtyNnkvZWNNSzVtVk9LRlRmSkpZMUpoRWNwbFNDRVVVYmhpSXFZMEdhVlZMcXZnYTJwdUR3biszSDNtRW5mQUE9PQo=",
-      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.222/C.A.L.E_0.24.222_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTENIa2pKdkJMNXphcWxERmY0VTdYZXgrQ3BGY1dPNzVpZERmVXVodUxKdEdpY0R3T09IMVVRM2FIdVc2dUhMQ2NHV2luY0xRb1JkYmdkSzdIanlkd09pWHAzWlA4eGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTg2NzEwCWZpbGU6Qy5BLkwuRV8wLjI0LjIyOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4yMjgKakhPeDBybGtUaFZ5QnlKbmZDd2htcjVEQXlETEhLdk1nKzJReXJ2TjRhUEcwVVpyZ25DYW5FeU1LTVJrSUgzS2lKc0wxU1ZhcHRlYWtac1ZqS0Z0Qmc9PQo=",
+      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.228/C.A.L.E_0.24.228_x64-setup.exe"
     }
   }
 }
