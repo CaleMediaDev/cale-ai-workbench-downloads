@@ -60,10 +60,22 @@ jobs:
           name: reviewed-cale-draft-${{ github.run_id }}
           path: ${{ runner.temp }}/cale-hosted-226-assets
       - name: Verify pinned transferred bytes, install, and run once without a write token
+        id: installed_smoke
         env:
           CALE_BINDING_JSON: ${{ inputs.binding_json }}
           CALE_BINDING_SHA256: ${{ inputs.binding_sha256 }}
         run: ./ci/Invoke-Hosted-Installer-Smoke.ps1 -Mode Install
+      - name: PowerShell-only failure diagnostics before Node artifact action
+        if: always()
+        run: |
+          $ErrorActionPreference='Continue'
+          $run=Join-Path $env:RUNNER_TEMP 'cale-hosted-226'
+          $drive=[IO.DriveInfo]::new([IO.Path]::GetPathRoot($run))
+          Write-Host ('CALE_HOSTED_FALLBACK '+(@{available_disk_bytes=$drive.AvailableFreeSpace;installed_smoke_step_outcome='${{ steps.installed_smoke.outcome }}';powershell_version=[string]$PSVersionTable.PSVersion;scope='PowerShell only; no app/model/executable probe or secret/env dump'}|ConvertTo-Json -Compress))
+          foreach($name in @('host-token-elevation.json','app-token-elevation.json','watcher-startup-failure.json','webview-policy-restored.json','webview-policy-restore-failure.json')){
+            $file=Join-Path $run $name
+            if([IO.File]::Exists($file) -and (Get-Item -LiteralPath $file).Length -le 16384){try{$safe=Get-Content -LiteralPath $file -Raw|ConvertFrom-Json -ErrorAction Stop;Write-Host ('CALE_HOSTED_FALLBACK '+(@{receipt=$name;value=$safe}|ConvertTo-Json -Depth 9 -Compress))}catch{Write-Host ('CALE_HOSTED_FALLBACK receipt_unreadable='+$name)}}else{Write-Host ('CALE_HOSTED_FALLBACK receipt_absent_or_oversized='+$name)}
+          }
       - name: Preserve sanitized proof and failures
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
