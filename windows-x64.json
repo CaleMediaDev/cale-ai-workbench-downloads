@@ -1,11 +1,11 @@
 {
-  "version": "0.24.221",
-  "pub_date": "2026-12-06T05:56:45Z",
-  "notes": "C.A.L.E is one full app. The initial installation includes Chat, local AI, project tools and browser automation. Add creative studios and device features from their pages when needed.\n\nBuild source: 3be5a14977fba646104b32a0dd9da515d0d72954.",
+  "version": "0.24.222",
+  "pub_date": "2026-12-06T07:54:34Z",
+  "notes": "C.A.L.E: automatic compatible graphics setup, Vulkan support and Check for updates with saved automatic-check preference. Full app with Chat/local AI/browser first and optional studios/devices. Build source: e58cb2c4a8f96d1f076779bf7369000fb8207193.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTENIa2pKdkJMNTRIbnVWdjNVa2dtenlrOGtaakhmbzBsbGI4SnJLd0taMUdoeHhWVTRSRWluVUZZZlZLV2IwM3JGVVBwY3lWRTI3ek9vQUdIYi9LbXFsVkNsZi9jcndvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTM0NzE3CWZpbGU6Qy5BLkwuRV8wLjI0LjIyMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4yMjEKemR4cFd5UDd0eG9oYzNZaE5HOTQySDNReTdYQTB2RHI5TnJnOG43YUI1OEE4TUM2Zi9FQ05tOGhPVnYzRlpBMDRXUUVwN1RROERlMit2dGplMEtxRHc9PQo=",
-      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.221/C.A.L.E_0.24.221_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTENIa2pKdkJMNTVuT1RRMHZnclRLSXhoR05WdzcycW53MkNGU2Y5eWJGL3hpMy9xL2kyekwyU0UrMnVGcmhzdXh4amhvSVBYVUVlMW1DSklSYnZsWFV0bzUzSDA2Mnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTQyNTcxCWZpbGU6Qy5BLkwuRV8wLjI0LjIyMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4yMjIKQzVwc3RWWWlCSmxDcGl1ampCWDZEWCtyNnkvZWNNSzVtVk9LRlRmSkpZMUpoRWNwbFNDRVVVYmhpSXFZMEdhVlZMcXZnYTJwdUR3biszSDNtRW5mQUE9PQo=",
+      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.222/C.A.L.E_0.24.222_x64-setup.exe"
     }
   }
 }
