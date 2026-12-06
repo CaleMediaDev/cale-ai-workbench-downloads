@@ -1,0 +1,78 @@
+name: Verify downloaded C.A.L.E installer on fresh hosted Windows
+on:
+  workflow_dispatch:
+    inputs:
+      binding_json:
+        description: Exact reviewed draft assets/source/public-pointer JSON
+        required: true
+        type: string
+      binding_sha256:
+        description: SHA256 of exact UTF8 binding_json bytes
+        required: true
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: cale-hosted-installed-226
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+      - name: GET-only exact draft asset controller (never executes downloaded code)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CALE_BINDING_JSON: ${{ inputs.binding_json }}
+          CALE_BINDING_SHA256: ${{ inputs.binding_sha256 }}
+        run: ./ci/Invoke-Hosted-Installer-Smoke.ps1 -Mode Fetch
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: reviewed-cale-draft-${{ github.run_id }}
+          path: ${{ runner.temp }}/cale-hosted-226-assets/*
+          if-no-files-found: error
+          retention-days: 1
+  installed-smoke:
+    needs: fetch
+    runs-on: windows-2025
+    timeout-minutes: 70
+    permissions:
+      contents: read
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: reviewed-cale-draft-${{ github.run_id }}
+          path: ${{ runner.temp }}/cale-hosted-226-assets
+      - name: Verify pinned transferred bytes, install, and run once without a write token
+        env:
+          CALE_BINDING_JSON: ${{ inputs.binding_json }}
+          CALE_BINDING_SHA256: ${{ inputs.binding_sha256 }}
+        run: ./ci/Invoke-Hosted-Installer-Smoke.ps1 -Mode Install
+      - name: Preserve sanitized proof and failures
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: cale-hosted-installed-226-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/cale-hosted-226/*.json
+            ${{ runner.temp }}/cale-hosted-226/*.jsonl
+            ${{ runner.temp }}/cale-hosted-226/*.log
+            ${{ runner.temp }}/cale-hosted-226/*.png
+          if-no-files-found: error
+          retention-days: 14
