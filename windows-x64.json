@@ -1,11 +1,11 @@
 {
-  "version": "0.24.220",
-  "pub_date": "2026-12-04T13:06:43Z",
-  "notes": "Keep the local coding worker's observed context stable between tool steps, reducing avoidable rewrites of earlier input during long work sessions.\n\nBefore using an extended context, the already-owned runtime checks its actual token count with the full original reply allowance reserved. If it will not fit, the worker selects its normal compact context before generation. Saved history, file checks, selected profiles and reply limits are preserved.\n\nFocused source checks and real native-token admission/rollover checks passed. End-to-end task completion and elapsed-time improvements remain separately qualified; the token-prefix comparison is not a measured speedup.\n\nBuild source:\n7287b8edd03706c756e1d0f45271056a4063c05d.\n",
+  "version": "0.24.221",
+  "pub_date": "2026-12-06T05:56:45Z",
+  "notes": "C.A.L.E is one full app. The initial installation includes Chat, local AI, project tools and browser automation. Add creative studios and device features from their pages when needed.\n\nBuild source: 3be5a14977fba646104b32a0dd9da515d0d72954.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdXJzVDY0ZzJ1OGhSUUdaOEJ0U2hDY2o0NjcvSVZaNDh5bkcxQmpuS1VPMWZmSEtmTVdobE5uTzgza3cwa3hTd3crcGtvVjFCNnByMGFWbFlMSUZ6c1pmTitscDJCK3dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzg4OTYwCWZpbGU6Q2FsZSBXb3JrYmVuY2ggUHJldmlld18wLjI0LjIyMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4yMjAKWFNWQ3hMV005QS8xbUNlaEkvUSt1RkJrSnVnYnpiME0yMjAzeFA3VTRVUHhoQ21kcWdkRXlENmVEdmZxNGZldHlEL0cwc21LcTlJYWFkeHg0ZE9JQUE9PQo=",
-      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.220/Cale-AI-Workbench-light-Setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTENIa2pKdkJMNTRIbnVWdjNVa2dtenlrOGtaakhmbzBsbGI4SnJLd0taMUdoeHhWVTRSRWluVUZZZlZLV2IwM3JGVVBwY3lWRTI3ek9vQUdIYi9LbXFsVkNsZi9jcndvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTM0NzE3CWZpbGU6Qy5BLkwuRV8wLjI0LjIyMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4yMjEKemR4cFd5UDd0eG9oYzNZaE5HOTQySDNReTdYQTB2RHI5TnJnOG43YUI1OEE4TUM2Zi9FQ05tOGhPVnYzRlpBMDRXUUVwN1RROERlMit2dGplMEtxRHc9PQo=",
+      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.221/C.A.L.E_0.24.221_x64-setup.exe"
     }
   }
 }
