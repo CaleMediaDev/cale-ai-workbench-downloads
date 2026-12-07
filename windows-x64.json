@@ -1,11 +1,11 @@
 {
-  "version": "0.24.228",
-  "pub_date": "2026-12-06T20:58:55Z",
-  "notes": "C.A.L.E 0.24.228 fixes first-Try preview layout timing, false stale-check status for unchanged projects, and form submission support in isolated previews. Full app with Chat/browser first, optional features and separate 35B coding setup. Build source: 4fed0f32a521d00b03e6930a32b1d2306ac2b32c.",
+  "version": "0.24.235",
+  "pub_date": "2026-12-07T07:10:24Z",
+  "notes": "C.A.L.E 0.24.235 fixes local project worker cleanup, continuation with saved messages, and preview storage recovery. The optional 35B setup uses Qwen4-35B-A3B. Build source 788e0790cfa3cf644fbd1c155694417b11ebf2c7.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTENIa2pKdkJMNXphcWxERmY0VTdYZXgrQ3BGY1dPNzVpZERmVXVodUxKdEdpY0R3T09IMVVRM2FIdVc2dUhMQ2NHV2luY0xRb1JkYmdkSzdIanlkd09pWHAzWlA4eGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTg2NzEwCWZpbGU6Qy5BLkwuRV8wLjI0LjIyOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4yMjgKakhPeDBybGtUaFZ5QnlKbmZDd2htcjVEQXlETEhLdk1nKzJReXJ2TjRhUEcwVVpyZ25DYW5FeU1LTVJrSUgzS2lKc0wxU1ZhcHRlYWtac1ZqS0Z0Qmc9PQo=",
-      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.228/C.A.L.E_0.24.228_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTENIa2pKdkJMNTd5UjZkdHJCb01QUGR0MXRZbkk2Tm03U3g3Tm1qUng5WHQzSzVrMEttRmhVNWR1dXdUVDhpVWhlQjBlbm43eGlDa211aytrNGN4VktrZ3BNSEhla1FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI2MjUwCWZpbGU6Qy5BLkwuRV8wLjI0LjIzNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4yMzUKVnc4djhiZ1BoZDZ0bnhNUjQ1TG0ycVYySHN2bGdDZmtYRWdGUys5bHJ5VzBQMDcrZmtKYVpHbTV6ZWxUOVN1eHZPQkI0QTg1VDZuYjg3eXd4dnRnQ3c9PQo=",
+      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.235/C.A.L.E_0.24.235_x64-setup.exe"
     }
   }
 }
