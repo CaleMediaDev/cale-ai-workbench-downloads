@@ -17,6 +17,33 @@ function Get-InstallerContract([version]$Version,[bool]$Interactive) {
         ProjectionExpected=$themed
     }
 }
+function Write-FirstLaunchEvidence([hashtable]$State) {
+    $json=$State.Evidence|ConvertTo-Json -Depth 4 -Compress
+    [IO.File]::WriteAllText($State.ReceiptPath,$json,[Text.UTF8Encoding]::new($false))
+    # This workflow has no artifact upload: retain the same bounded receipt in its log.
+    Write-Host "FIRST_LAUNCH_EVIDENCE $json"
+}
+function Update-FirstLaunchState([hashtable]$State,[string]$Exe) {
+    if(!$State.Process){
+        $matches=@(Get-Process -Name 'cale-workbench-next' -ErrorAction SilentlyContinue |Where-Object Path -eq $Exe)
+        if($matches.Count -gt 1){throw 'More than one installed application process appeared on first launch'}
+        if($matches.Count -eq 1){$State.Process=$matches[0]}
+        elseif(!$State.InstallerLaunchExpected -and !$State.ExplicitStartAttempted){
+            # /P without /R deliberately does not launch. This is its first start, not recovery.
+            $State.ExplicitStartAttempted=$true
+            $State.Evidence.explicit_start_attempted=$true
+            Write-FirstLaunchEvidence $State
+            $State.Process=Start-Process -FilePath $Exe -PassThru
+        }
+    }
+    if($State.Process){
+        $State.Evidence.process_observed=$true
+        $State.Evidence.process_id=$State.Process.Id
+        $State.Evidence.process_start_utc=$State.Process.StartTime.ToUniversalTime().ToString('o')
+        $State.Process.Refresh()
+        if($State.Process.HasExited){throw 'The first application process exited; recovery launch is forbidden'}
+    }
+}
 $version=$Tag.Substring(6)
 $contract=Get-InstallerContract ([version]$version) ([bool]$Interactive)
 $base=Join-Path $env:LOCALAPPDATA $contract.Product
@@ -38,6 +65,21 @@ public static class InstallerWindow {
   [DllImport("user32.dll")] public static extern bool PostMessage(IntPtr window, uint message, IntPtr wparam, IntPtr lparam);
 }
 '@
+# Modern GUI Finish runs RunMainBinary. Passive /P has no /R and does not auto-open.
+# Older installer contracts retain their previous explicit-if-absent behavior.
+$firstLaunch=@{
+    InstallerLaunchExpected=($contract.Modern -and $contract.Manual)
+    ExplicitStartAttempted=$false; Process=$null
+    ReceiptPath=(Join-Path $env:RUNNER_TEMP 'Cale-first-launch.json')
+    Evidence=[ordered]@{
+        schema='cale.fresh-install.first-launch.v1'; tag=$Tag
+        installer_launch_expected=($contract.Modern -and $contract.Manual)
+        finish_click_posted=$false; explicit_start_attempted=$false
+        process_observed=$false; process_id=$null; process_start_utc=$null
+        window_and_webview_ready=$false; passed=$false; failure=$null
+    }
+}
+Write-FirstLaunchEvidence $firstLaunch
 $timer=[Diagnostics.Stopwatch]::StartNew()
 $manual=$contract.Manual
 $setup=if($manual){Start-Process -PassThru -FilePath $package}else{Start-Process -PassThru -FilePath $package -ArgumentList $contract.Arguments}
@@ -56,7 +98,11 @@ while(!$setup.HasExited -and $timer.Elapsed.TotalMinutes -lt 7){
                 $action=[InstallerWindow]::FindWindowEx($panel,[IntPtr]::Zero,'Button',$caption)
                 if(!$clickedFinish -and $action -ne [IntPtr]::Zero -and [InstallerWindow]::IsWindowVisible($action)){
                     if(![InstallerWindow]::PostMessage($action,245,[IntPtr]::Zero,[IntPtr]::Zero)){throw "Could not click $caption"}
-                    if($clickedInstall){$clickedFinish=$true}else{$clickedInstall=$true}
+                    if($clickedInstall){
+                        $clickedFinish=$true
+                        $firstLaunch.Evidence.finish_click_posted=$true
+                        Write-FirstLaunchEvidence $firstLaunch
+                    }else{$clickedInstall=$true}
                 }
             }
         }
@@ -78,25 +124,28 @@ if($contract.Modern){
     if($installedVersion.FileMajorPart -ne $expectedVersion.Major -or $installedVersion.FileMinorPart -ne $expectedVersion.Minor -or $installedVersion.FileBuildPart -ne $expectedVersion.Build -or $installedVersion.FilePrivatePart -ne 0){throw 'Installed PE version differs from the requested stable release'}
 }elseif($installedVersion.ProductVersion -ne $version){throw 'Missing installed version or registration'}
 if(!(Test-Path $key)){throw 'Missing installed version or registration'}
-$node=Join-Path $base 'runtime/node.exe'
-$env:PLAYWRIGHT_BROWSERS_PATH=Join-Path $base 'runtime/browsers'
-$playwright=Join-Path $base 'runtime/node_modules/playwright'
-$env:CHECK_PLAYWRIGHT=$playwright
-$source=@'
+try{
+    $deadline=(Get-Date).AddSeconds(70)
+    do{
+        Update-FirstLaunchState $firstLaunch $exe
+        $app=$firstLaunch.Process
+        $view=$null
+        if($app){$view=Get-CimInstance Win32_Process -Filter "Name='msedgewebview2.exe' AND ParentProcessId=$($app.Id)"}
+        if($app -and $app.MainWindowHandle -ne [IntPtr]::Zero -and $view){break};Start-Sleep -Seconds 1
+    }while((Get-Date) -lt $deadline)
+    if(!$app -or $app.MainWindowHandle -eq [IntPtr]::Zero -or !$view){throw 'The first application window and WebView2 did not start; no recovery launch was attempted'}
+    $firstLaunch.Evidence.window_and_webview_ready=$true
+    $node=Join-Path $base 'runtime/node.exe'
+    $env:PLAYWRIGHT_BROWSERS_PATH=Join-Path $base 'runtime/browsers'
+    $playwright=Join-Path $base 'runtime/node_modules/playwright'
+    $env:CHECK_PLAYWRIGHT=$playwright
+    $source=@'
 const {chromium}=require(process.env.CHECK_PLAYWRIGHT);
 (async()=>{const b=await chromium.launch({channel:'chromium',headless:true,chromiumSandbox:true});try{const page=await b.newPage();await page.setContent('<title>Local project</title>');if(await page.title()!=='Local project')throw Error('Bundled browser could not render');}finally{await b.close()}})().catch(e=>{console.error(e);process.exitCode=1});
 '@
-& $node -e $source
-if($LASTEXITCODE){throw 'Installed browser failed'}
-$app=Get-Process -Name 'cale-workbench-next' -ErrorAction SilentlyContinue |Where-Object Path -eq $exe |Select-Object -First 1
-if(!$app){$app=Start-Process -FilePath $exe -PassThru}
-try{
-    $deadline=(Get-Date).AddSeconds(70)
-    do{$app.Refresh();if($app.HasExited){throw 'Workbench exited before first launch'}
-        $view=Get-CimInstance Win32_Process -Filter "Name='msedgewebview2.exe' AND ParentProcessId=$($app.Id)"
-        if($app.MainWindowHandle -ne [IntPtr]::Zero -and $view){break};Start-Sleep -Seconds 1
-    }while((Get-Date) -lt $deadline)
-    if($app.MainWindowHandle -eq [IntPtr]::Zero -or !$view){throw 'The application window and WebView2 did not start'}
+    & $node -e $source
+    if($LASTEXITCODE){throw 'Installed browser failed'}
+
     $shortcuts=@(Get-ChildItem ([Environment]::GetFolderPath('DesktopDirectory')),([Environment]::GetFolderPath('Programs')) -Filter $contract.Shortcut -Recurse -File)
     if(!$shortcuts.Count){throw 'Workbench shortcut missing'}
     if($contract.Modern){
@@ -107,7 +156,18 @@ try{
     if($contract.ProjectionExpected -and !$seen){throw 'Projection Room did not appear'}
     if([version]$version -ge [version]'0.24.76' -and (Test-Path "$env:PLAYWRIGHT_BROWSERS_PATH/chromium_headless_shell-1252")){throw 'Redundant browser shipped'}
     $bytes=(Get-ChildItem $base -Recurse -File|Measure-Object Length -Sum).Sum
+    $app.Refresh()
+    if($app.HasExited){throw 'The first application process exited during installed checks; recovery launch is forbidden'}
+    $firstLaunch.Evidence.passed=$true
     $receipt="Windows $([Environment]::OSVersion.Version), Workbench $version, setup $($timer.Elapsed.TotalSeconds.ToString('0.0')) seconds, download $($asset[0].size) bytes, installed $bytes bytes, projection expected $($contract.ProjectionExpected) and visible $seen, interactive welcome and finish $clickedFinish, first launch and offline bundled Chromium passed."
     $receipt
     if($env:GITHUB_STEP_SUMMARY){Add-Content $env:GITHUB_STEP_SUMMARY $receipt}
-}finally{if(!$app.HasExited){[void]$app.CloseMainWindow()}}
+}catch{
+    $firstLaunch.Evidence.passed=$false
+    $firstLaunch.Evidence.failure=$_.Exception.Message
+    throw
+}finally{
+    Write-FirstLaunchEvidence $firstLaunch
+    $app=$firstLaunch.Process
+    if($app -and !$app.HasExited){[void]$app.CloseMainWindow()}
+}
