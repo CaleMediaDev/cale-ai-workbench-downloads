@@ -4,13 +4,13 @@
 
 The full AI workbench. Start with Chat and add features when you need them.
 
-**[Download C.A.L.E for Windows x64](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.236/C.A.L.E_0.24.236_x64-setup.exe)** | [Release notes and checksums](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/tag/rust-v0.24.236)
+**[Download C.A.L.E for Windows x64](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.237/C.A.L.E_0.24.237_x64-setup.exe)** | [Release notes and checksums](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/tag/rust-v0.24.237)
 
 C.A.L.E starts with Chat, saved conversations, local AI, project tools and browser
 automation. Images, Video, Music, 3D, Android and Home/device tools are available
 in the same app. Choose **Install** on a feature page to add its components.
 
-The Windows installer is **340.9 MB** and includes Chat and browser runtimes.
+The Windows installer is **339.9 MB** and includes Chat and browser runtimes.
 First launch downloads **four Core model files, about 4.56 GB**, with per-file
 progress. No separate Ollama installation is needed.
 
@@ -18,7 +18,7 @@ The optional coding setup downloads **SC117 Qwen4-35B-A3B** with 35.2 GB of mode
 
 ## Install
 
-1. Run **C.A.L.E_0.24.236_x64-setup.exe**.
+1. Run **C.A.L.E_0.24.237_x64-setup.exe**.
 2. Open **C.A.L.E** and let the local AI setup finish.
 3. Start working in Chat. Add other features whenever you want them.
 
@@ -27,7 +27,7 @@ Chat stays available while additional components install. C.A.L.E checks your PC
 and automatically prepares compatible graphics acceleration. NVIDIA setup adds
 about **916.7 MB**; Vulkan setup for compatible AMD or Intel graphics adds about
 **39.1 MB**. Basic Chat can use the CPU when acceleration is unavailable.
-Running the 35B in this release requires NVIDIA compute capability 8.6, driver series 616, at least 11,000 MiB of free GPU memory, and at least 64 GiB each of available RAM and Windows commit capacity. The developer tested an RTX 3060. Other PCs can save the 35B files and use the starter Chat models. Chat shows saved project files as a build progresses. When the first web page arrives, its preview opens in the conversation and updates as files change.
+C.A.L.E checks the free GPU memory, RAM and Windows commit headroom on your PC. It can place the full 35B on a compatible GPU when it fits, divide the work between GPU and RAM, or use the CPU. There is no fixed upper VRAM limit. A new GPU configuration must pass a local model build and an offline browser check. The measured CPU configuration needs 26 GiB free physical RAM and 14 GiB commit headroom. See the release notes for the tested hardware. Chat shows saved project files as a build progresses. When the first web page arrives, its preview opens in the conversation and updates as files change.
 
 Use **Check for updates** beside the version number. Automatic update checks can
 be switched on or off in Settings. Download an available update when you are
@@ -35,7 +35,7 @@ ready, then let C.A.L.E save and close; open it again to finish installing.
 
 C.A.L.E is free to use. Every feature is available without a donation.
 
-Version **0.24.236** | Build source: `f160e62e2d6f6adfa1c282d6b9aeda38dd5c3a51` | [Release history](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases)
+Version **0.24.237** | Build source: `c8f0b5d90c6ee9f7cd3b8f33e6b0f8f71974caac` | [Release history](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases)
 
 ## Made with C.A.L.E
 
