@@ -1,11 +1,11 @@
 {
-  "version": "0.24.235",
-  "pub_date": "2026-12-07T07:10:24Z",
-  "notes": "C.A.L.E 0.24.235 fixes local project worker cleanup, continuation with saved messages, and preview storage recovery. The optional 35B setup uses Qwen4-35B-A3B. Build source 788e0790cfa3cf644fbd1c155694417b11ebf2c7.",
+  "version": "0.24.236",
+  "pub_date": "2026-12-07T07:59:32Z",
+  "notes": "Download the optional 35B coding model on any supported Windows x64 PC with enough storage. C.A.L.E explains what the model needs to run. Chat opens the project preview when the first page is saved and updates it as files change. Build source f160e62e2d6f6adfa1c282d6b9aeda38dd5c3a51.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTENIa2pKdkJMNTd5UjZkdHJCb01QUGR0MXRZbkk2Tm03U3g3Tm1qUng5WHQzSzVrMEttRmhVNWR1dXdUVDhpVWhlQjBlbm43eGlDa211aytrNGN4VktrZ3BNSEhla1FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI2MjUwCWZpbGU6Qy5BLkwuRV8wLjI0LjIzNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4yMzUKVnc4djhiZ1BoZDZ0bnhNUjQ1TG0ycVYySHN2bGdDZmtYRWdGUys5bHJ5VzBQMDcrZmtKYVpHbTV6ZWxUOVN1eHZPQkI0QTg1VDZuYjg3eXd4dnRnQ3c9PQo=",
-      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.235/C.A.L.E_0.24.235_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTENIa2pKdkJMNTlpVk12bE5vdm5PMWg0cUVaeUw3SjRiZ1NoVDZsaXdiS0ptZlVnVnYxUGJ1MG9TVzI3NXFyRzl5MGZrSUtXOVd1N2taY05uNjZRcFVnV0JRUGkvYmdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI4NzIzCWZpbGU6Qy5BLkwuRV8wLjI0LjIzNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4yMzYKVllEZG1SSzRDekhYajkxZ1dFWjZ1Mm5EYWdMbHBCaHZUQWhBczRpblZIdGZ1S3A2Y2FFSUpvV3diT2ZrdGRYSDYwbU11QXZySFdpTTdaSk5NR2pqQ2c9PQo=",
+      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.236/C.A.L.E_0.24.236_x64-setup.exe"
     }
   }
 }
