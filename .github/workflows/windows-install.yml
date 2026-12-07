@@ -3,15 +3,51 @@ on:
   workflow_dispatch:
     inputs:
       tag:
-        description: Published Windows release tag
+        description: Installer version tag (rust-vX, published or pinned draft)
         required: true
+        type: string
+      candidate_json:
+        description: Optional exact reviewed unpublished candidate binding JSON
+        required: false
+        default: ''
+        type: string
+      candidate_sha256:
+        description: SHA256 of exact UTF8 candidate_json bytes
+        required: false
+        default: ''
         type: string
   release:
     types: [published]
 permissions:
   contents: read
 jobs:
+  fetch_candidate:
+    if: ${{ github.event_name == 'workflow_dispatch' && inputs.candidate_json != '' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: GET-only pinned draft fetch, without executing downloaded code
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ inputs.tag }}
+          CALE_CANDIDATE_JSON: ${{ inputs.candidate_json }}
+          CALE_CANDIDATE_SHA256: ${{ inputs.candidate_sha256 }}
+        run: ./checks/fetch-draft-installer.ps1
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: pinned-draft-installer-${{ github.run_id }}
+          path: ${{ runner.temp }}/cale-draft-candidate/*
+          if-no-files-found: error
+          retention-days: 1
   install:
+    needs: fetch_candidate
+    if: ${{ !cancelled() && (needs.fetch_candidate.result == 'success' || needs.fetch_candidate.result == 'skipped') }}
     strategy:
       fail-fast: false
       matrix:
@@ -25,9 +61,27 @@ jobs:
       - name: Check first-launch regression guards
         shell: pwsh
         run: ./checks/test-first-launch.ps1
-      - name: Install the public release and start Workbench
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        if: ${{ needs.fetch_candidate.result == 'success' }}
+        with:
+          name: pinned-draft-installer-${{ github.run_id }}
+          path: ${{ runner.temp }}/cale-draft-candidate
+      - name: Install the reviewed installer and start Workbench
         shell: pwsh
         env:
           RELEASE_TAG: ${{ inputs.tag || github.event.release.tag_name }}
           TEST_OS: ${{ matrix.os }}
-        run: ./checks/fresh-install.ps1 -Tag $env:RELEASE_TAG -Interactive:($env:TEST_OS -eq 'windows-2025')
+          CALE_CANDIDATE_JSON: ${{ inputs.candidate_json }}
+          CALE_CANDIDATE_SHA256: ${{ inputs.candidate_sha256 }}
+        run: |
+          if($env:CALE_CANDIDATE_JSON){
+            $root=Join-Path $env:RUNNER_TEMP 'cale-draft-candidate'
+            $binding=Join-Path $root 'binding.json'
+            if($env:CALE_CANDIDATE_SHA256 -cnotmatch '^[a-f0-9]{64}$' -or (Get-FileHash -LiteralPath $binding -Algorithm SHA256).Hash.ToLowerInvariant() -cne $env:CALE_CANDIDATE_SHA256){throw 'Transferred candidate binding differs'}
+            $b=Get-Content -LiteralPath $binding -Raw|ConvertFrom-Json
+            if($env:RELEASE_TAG -cne ('rust-v'+$b.version)){throw 'Candidate installer version differs'}
+            ./checks/fresh-install.ps1 -Tag $env:RELEASE_TAG -Interactive:($env:TEST_OS -eq 'windows-2025') -InstallerPath (Join-Path $root 'installer.exe') -InstallerSha256 $b.installer.sha256 -InstallerBytes $b.installer.bytes
+          }else{
+            if($env:CALE_CANDIDATE_SHA256){throw 'Candidate SHA requires candidate JSON'}
+            ./checks/fresh-install.ps1 -Tag $env:RELEASE_TAG -Interactive:($env:TEST_OS -eq 'windows-2025')
+          }

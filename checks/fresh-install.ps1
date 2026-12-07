@@ -1,4 +1,5 @@
-param([Parameter(Mandatory)][ValidatePattern('^rust-v[0-9]+\.[0-9]+\.[0-9]+$')][string]$Tag,[switch]$Interactive)
+param([Parameter(Mandatory)][ValidatePattern('^rust-v[0-9]+\.[0-9]+\.[0-9]+$')][string]$Tag,[switch]$Interactive,
+    [string]$InstallerPath,[string]$InstallerSha256,[long]$InstallerBytes=0)
 $ErrorActionPreference='Stop'
 function Get-InstallerContract([version]$Version,[bool]$Interactive) {
     # 228 uses the currentUser Tauri NSIS C.A.L.E contract. Older tags retain their checks.
@@ -49,12 +50,21 @@ $contract=Get-InstallerContract ([version]$version) ([bool]$Interactive)
 $base=Join-Path $env:LOCALAPPDATA $contract.Product
 $key='HKCU:/Software/Microsoft/Windows/CurrentVersion/Uninstall/'+$contract.Product
 if((Test-Path $base) -or (Test-Path $key) -or (Test-Path "$env:APPDATA/com.calemedia.workbench.next")){throw 'A fresh profile is required'}
-$release=Invoke-RestMethod "https://api.github.com/repos/CaleMediaDev/cale-ai-workbench-downloads/releases/tags/$Tag"
-$asset=@($release.assets|Where-Object name -eq $contract.Asset)
-if($asset.Count -ne 1 -or $asset[0].digest -notmatch '^sha256:[0-9a-f]{64}$'){throw 'Expected one verified installer'}
-$package=Join-Path $env:RUNNER_TEMP 'CaleSetup.exe'
-Invoke-WebRequest $asset[0].browser_download_url -OutFile $package
-if("sha256:$((Get-FileHash $package).Hash.ToLowerInvariant())" -cne $asset[0].digest){throw 'Release payload differs'}
+if($InstallerPath){
+    # Only the isolated authenticated fetch job handles draft credentials/assets.
+    if($InstallerSha256 -cnotmatch '^[a-f0-9]{64}$' -or $InstallerBytes -le 0 -or ![IO.Path]::IsPathFullyQualified($InstallerPath) -or !(Test-Path -LiteralPath $InstallerPath -PathType Leaf)){throw 'Exact transferred installer path/bytes/SHA required'}
+    $package=$InstallerPath
+    if((Get-Item -LiteralPath $package).Length -ne $InstallerBytes -or (Get-FileHash -LiteralPath $package -Algorithm SHA256).Hash.ToLowerInvariant() -cne $InstallerSha256){throw 'Transferred candidate installer bytes differ'}
+    $asset=@([pscustomobject]@{size=$InstallerBytes;digest=('sha256:'+$InstallerSha256)})
+}else{
+    if($InstallerSha256 -or $InstallerBytes){throw 'Transferred installer metadata requires a local installer path'}
+    $release=Invoke-RestMethod "https://api.github.com/repos/CaleMediaDev/cale-ai-workbench-downloads/releases/tags/$Tag"
+    $asset=@($release.assets|Where-Object name -eq $contract.Asset)
+    if($asset.Count -ne 1 -or $asset[0].digest -notmatch '^sha256:[0-9a-f]{64}$'){throw 'Expected one verified installer'}
+    $package=Join-Path $env:RUNNER_TEMP 'CaleSetup.exe'
+    Invoke-WebRequest $asset[0].browser_download_url -OutFile $package
+    if("sha256:$((Get-FileHash $package).Hash.ToLowerInvariant())" -cne $asset[0].digest){throw 'Release payload differs'}
+}
 Add-Type -TypeDefinition @'
 using System;
 using System.Runtime.InteropServices;
