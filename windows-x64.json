@@ -1,11 +1,11 @@
 {
-  "version": "0.24.240",
-  "pub_date": "2026-12-07T22:19:44Z",
-  "notes": "C.A.L.E can finish verification sooner for eligible simple websites built by the local 35B. The installed development PC finished the same Cedar Lawn Care brief in 6m18s, compared with 8m23s on 0.24.238. Build source 9f3a19dc8df7b1f19213063c7ffcccae5511a543.",
+  "version": "0.24.241",
+  "pub_date": "2026-12-07T23:00:48Z",
+  "notes": "Ask Chat to find local businesses on Google Maps and put the results in an Excel workbook. Select a business to review and send a website inquiry. C.A.L.E. skips forms that present a CAPTCHA and saves the outcome in your chat. Build source 62d18456b8bf2b4b0e5afbff1c9ff1196a0b7051.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTENIa2pKdkJMNTYzT05lcXZHa1p3RXErZUVZUUg0ZVhxWEFvQno4WUFMYnh3MXZLVXovQW1PUlRzM045b1VPczR6M1pURUNXbjhqS0REdzRibkRvM1VWOGxYVWdhbHd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjgwOTU1CWZpbGU6Qy5BLkwuRV8wLjI0LjI0MF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4yNDAKaGNZWlBYd1hJekplQXlGazFqNnpBa1F4WHFkenN6VDdiN2lZNXFwNitGcS9wTUI5MXh0Nnc4VUpCc0dpNmJQUXhjN3diR0JEUEc2eVliTVNnakpOQnc9PQo=",
-      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.240/C.A.L.E_0.24.240_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTENIa2pKdkJMNTkyTjJ6dFFxYkpsVFBVM0U1ejhsMmljTkNRS2FseHlmOGt0TXlRd0JwbVVTV3FDWE1rSTBxdU56eFdoN2NpRHp4Y1JLakkzSFFEeGJOMmpacitwNVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjgzNjg1CWZpbGU6Qy5BLkwuRV8wLjI0LjI0MV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4yNDEKdWVNSHZrcEQrZkR2YVlpZUVHMzZBV1dCNW5tcEtLaVVvMEtROXozeUZXc3l5WEhha28wTkNneVltYm15WmYxU3lWVXd0NmVrOVBRUDdzSzZabE5zQ0E9PQo=",
+      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.241/C.A.L.E_0.24.241_x64-setup.exe"
     }
   }
 }

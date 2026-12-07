@@ -4,11 +4,13 @@
 
 The full AI workbench. Start with Chat and add features when you need them.
 
-**[Download C.A.L.E for Windows x64](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.240/C.A.L.E_0.24.240_x64-setup.exe)** | [Release notes and checksums](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/tag/rust-v0.24.240)
+**[Download C.A.L.E for Windows x64](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.241/C.A.L.E_0.24.241_x64-setup.exe)** | [Release notes and checksums](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/tag/rust-v0.24.241)
 
 C.A.L.E starts with Chat, saved conversations, local AI, project tools and browser
 automation. Images, Video, Music, 3D, Android and Home/device tools are available
 in the same app. Choose **Install** on a feature page to add its components.
+
+Ask Chat to find local businesses on Google Maps and save the results as an Excel file. Select a recipient to review and send a website inquiry.
 
 The Windows installer is **341.0 MB** and includes Chat and browser runtimes.
 First launch downloads **four Core model files, about 4.56 GB**, with per-file
@@ -18,7 +20,7 @@ The optional coding setup downloads **SC117 Qwen4-35B-A3B** with 35.2 GB of mode
 
 ## Install
 
-1. Run **C.A.L.E_0.24.240_x64-setup.exe**.
+1. Run **C.A.L.E_0.24.241_x64-setup.exe**.
 2. Open **C.A.L.E** and let the local AI setup finish.
 3. Start working in Chat. Add other features whenever you want them.
 
@@ -35,7 +37,7 @@ ready, then let C.A.L.E save and close; open it again to finish installing.
 
 C.A.L.E is free to use. Every feature is available without a donation.
 
-Version **0.24.240** | Build source: `9f3a19dc8df7b1f19213063c7ffcccae5511a543` | [Release history](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases)
+Version **0.24.241** | Build source: `62d18456b8bf2b4b0e5afbff1c9ff1196a0b7051` | [Release history](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases)
 
 ## Made with C.A.L.E
 
