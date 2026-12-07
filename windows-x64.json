@@ -1,11 +1,11 @@
 {
-  "version": "0.24.237",
-  "pub_date": "2026-12-07T10:43:20Z",
-  "notes": "C.A.L.E can use more of a larger GPU for the 35B and use its checked CPU or hybrid configurations on other PCs. Type a wording replacement in the Chat linked to your project to apply the edit and verify the updated text. Build source c8f0b5d90c6ee9f7cd3b8f33e6b0f8f71974caac.",
+  "version": "0.24.238",
+  "pub_date": "2026-12-07T21:26:48Z",
+  "notes": "For a new website, C.A.L.E checks the requested heading text in its section. It accepts a valid heading level chosen by the site and keeps any level explicitly required in your prompt. Build source 7f066ca9ce32846d5aa3e636415ea0c8da38a2e3.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTENIa2pKdkJMNXdaNHhzR05MWTJvZ3VvTnpWeGtoOGpnMnEzZUpJR2MyRGdQN1d1dlN5OXR1cXV4alhoblB5RWVaMTlUV1lIVnVnS3c3Z0U1ZGhUNnZzS1I2RUNFMEFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjM5NjMzCWZpbGU6Qy5BLkwuRV8wLjI0LjIzN194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4yMzcKSTY4aFdFM2w2SHBhSVRwREgyMmZHUjgvZ1g1R0MwMTlqcGgycHhGcHBlcWY4MmdSVW1vUVdWMVlUOCt2QUtIeitoN1hESUJuQkNyWGJQMFpYOHJSQWc9PQo=",
-      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.237/C.A.L.E_0.24.237_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTENIa2pKdkJMNTZzMFNKMmJDUnNTZWxBaXZ6RkZrcjNFeHk2TndVUUdwVGN1TmdJMlFEQVg0cGg3T21IVzF4WkxBL0E2RGFZQjJlVHJxc3FCS2pKOXlDZEZkYytKa1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njc3ODI0CWZpbGU6Qy5BLkwuRV8wLjI0LjIzOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4yMzgKTlZSUGJlalRVdW0rSFEyTk1TcHd6RzMrT0hGZnRDdEhPMVFmMmJzRXZyYTRmRUtZK0FxVzlRa1NlaWpzb3FWMzNWMS80Zm15bEZoMUEvSHBybldDQ1E9PQo=",
+      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.238/C.A.L.E_0.24.238_x64-setup.exe"
     }
   }
 }
