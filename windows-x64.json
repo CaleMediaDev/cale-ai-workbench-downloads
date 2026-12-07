@@ -1,11 +1,11 @@
 {
-  "version": "0.24.238",
-  "pub_date": "2026-12-07T21:26:48Z",
-  "notes": "For a new website, C.A.L.E checks the requested heading text in its section. It accepts a valid heading level chosen by the site and keeps any level explicitly required in your prompt. Build source 7f066ca9ce32846d5aa3e636415ea0c8da38a2e3.",
+  "version": "0.24.240",
+  "pub_date": "2026-12-07T22:19:44Z",
+  "notes": "C.A.L.E can finish verification sooner for eligible simple websites built by the local 35B. The installed development PC finished the same Cedar Lawn Care brief in 6m18s, compared with 8m23s on 0.24.238. Build source 9f3a19dc8df7b1f19213063c7ffcccae5511a543.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTENIa2pKdkJMNTZzMFNKMmJDUnNTZWxBaXZ6RkZrcjNFeHk2TndVUUdwVGN1TmdJMlFEQVg0cGg3T21IVzF4WkxBL0E2RGFZQjJlVHJxc3FCS2pKOXlDZEZkYytKa1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njc3ODI0CWZpbGU6Qy5BLkwuRV8wLjI0LjIzOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4yMzgKTlZSUGJlalRVdW0rSFEyTk1TcHd6RzMrT0hGZnRDdEhPMVFmMmJzRXZyYTRmRUtZK0FxVzlRa1NlaWpzb3FWMzNWMS80Zm15bEZoMUEvSHBybldDQ1E9PQo=",
-      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.238/C.A.L.E_0.24.238_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTENIa2pKdkJMNTYzT05lcXZHa1p3RXErZUVZUUg0ZVhxWEFvQno4WUFMYnh3MXZLVXovQW1PUlRzM045b1VPczR6M1pURUNXbjhqS0REdzRibkRvM1VWOGxYVWdhbHd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjgwOTU1CWZpbGU6Qy5BLkwuRV8wLjI0LjI0MF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4yNDAKaGNZWlBYd1hJekplQXlGazFqNnpBa1F4WHFkenN6VDdiN2lZNXFwNitGcS9wTUI5MXh0Nnc4VUpCc0dpNmJQUXhjN3diR0JEUEc2eVliTVNnakpOQnc9PQo=",
+      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.240/C.A.L.E_0.24.240_x64-setup.exe"
     }
   }
 }
