@@ -1,11 +1,11 @@
 {
-  "version": "0.24.243",
-  "pub_date": "2026-12-07T23:43:15Z",
-  "notes": "Chat now searches more Google Maps terms, includes location evidence in Excel, and filters out unrelated places. It tells you when Maps provides only partial details. Build source 2a14aec3e933b8799522ac67e6e53c5561d086e1.",
+  "version": "0.24.244",
+  "pub_date": "2026-12-08T00:25:29Z",
+  "notes": "Search Michigan businesses beyond 200 results, pause and resume from Chat, and review a message before contacting eligible websites. Verified on a real discovery sample and 303 controlled listings. Build source d9762574fab64270b62087e4b404e62c6d23f7dc.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTENIa2pKdkJMNTJXOFp3djZ6VWlZRlBKL1F2WHB5bzBLWEdMSFBvYlVuWW5pbDdSdDZyY2hZR1JJcklpYXVqbGhJU3lQcW9ZK0hYVVovUTVtYnh3aTVORWh5U1NtNmdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njg2MzUxCWZpbGU6Qy5BLkwuRV8wLjI0LjI0M194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4yNDMKRnRzUnpIUjRCU3F5N01vZ2djdVNMZWVjSXJRZTI2UEVRYkQzejZpNlJTOGFUclhPdWdaYStFSmFBdFY3NGQwRGxvaEp4WmtUN0RNeVBIeS9WRmMyQ3c9PQo=",
-      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.243/C.A.L.E_0.24.243_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTENIa2pKdkJMNTNiU2RPL2N2dG4yM2FWMTFzVlJ6NmNUaGkyVlQvekczT2o5cHZiS2QzS05ucVo4MWVENWFUeTBoQUVTcW0wZ1V4WWVPMml4RUxoWGY5alpEUGpSRkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njg4NzI4CWZpbGU6Qy5BLkwuRV8wLjI0LjI0NF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4yNDQKZmlkM2tqUCtCbUpudmVXMmpxcFVGbzNKUXRDQTRuV1hzdUVISFZEa1NqWTJ0dFlENFV0WndJbnlLeVJLVDVvdzY3ZlZLUkhWb0pScys1eGdremxqQ2c9PQo=",
+      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.244/C.A.L.E_0.24.244_x64-setup.exe"
     }
   }
 }
