@@ -1,11 +1,11 @@
 {
-  "version": "0.24.244",
-  "pub_date": "2026-12-08T00:25:29Z",
-  "notes": "Search Michigan businesses beyond 200 results, pause and resume from Chat, and review a message before contacting eligible websites. Verified on a real discovery sample and 303 controlled listings. Build source d9762574fab64270b62087e4b404e62c6d23f7dc.",
+  "version": "0.24.245",
+  "pub_date": "2026-12-08T00:59:19Z",
+  "notes": "Filter saved business results in Chat by listed website, phone and other stored fields. Combine filters, reopen the saved view, or export every matching row to Excel. Build source d126c2adcd98f416513a4a4d7ba0afe6ca091486.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTENIa2pKdkJMNTNiU2RPL2N2dG4yM2FWMTFzVlJ6NmNUaGkyVlQvekczT2o5cHZiS2QzS05ucVo4MWVENWFUeTBoQUVTcW0wZ1V4WWVPMml4RUxoWGY5alpEUGpSRkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njg4NzI4CWZpbGU6Qy5BLkwuRV8wLjI0LjI0NF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4yNDQKZmlkM2tqUCtCbUpudmVXMmpxcFVGbzNKUXRDQTRuV1hzdUVISFZEa1NqWTJ0dFlENFV0WndJbnlLeVJLVDVvdzY3ZlZLUkhWb0pScys1eGdremxqQ2c9PQo=",
-      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.244/C.A.L.E_0.24.244_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTENIa2pKdkJMNTlxQk1JOVJ2c3o0clBUK3N4dFh2a0VSM0JSU1hkTlB0NU9tcnQ3NDUvSVRkd1BWdXRBVjQxdFBQSXdkMnRoWDZzaWE4RG9MUk9peWN3RzZuV2w0ZXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjkwNzg4CWZpbGU6Qy5BLkwuRV8wLjI0LjI0NV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4yNDUKM0pTWFdVZjRtNXc3amEzSndzd3RGT0xrWTJWMEZTZ3VSc1Z0UUJJOXNGVTNidlNjVm1GZ0tmaVJHcmxGVmhRQmtBWlRWQ3NCZ3hCbExhRjJrTW1FQWc9PQo=",
+      "url": "https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.245/C.A.L.E_0.24.245_x64-setup.exe"
     }
   }
 }

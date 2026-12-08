@@ -4,15 +4,15 @@
 
 The full AI workbench. Start with Chat and add features when you need them.
 
-**[Download C.A.L.E for Windows x64](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.244/C.A.L.E_0.24.244_x64-setup.exe)** | [Release notes and checksums](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/tag/rust-v0.24.244)
+**[Download C.A.L.E for Windows x64](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.245/C.A.L.E_0.24.245_x64-setup.exe)** | [Release notes and checksums](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/tag/rust-v0.24.245)
 
 C.A.L.E starts with Chat, saved conversations, local AI, project tools and browser
 automation. Images, Video, Music, 3D, Android and Home/device tools are available
 in the same app. Choose **Install** on a feature page to add its components.
 
-Ask Chat to find local businesses on Google Maps and save the results as an Excel file. For a statewide search, try **Find plumbers across Michigan**. C.A.L.E saves progress and lets you resume from the same conversation. Choose **Prepare message** to review a website inquiry and confirm sending it to the eligible recipients.
+Ask Chat to find local businesses on Google Maps and save the results as an Excel file. For a statewide search, try **Find plumbers across Michigan**. C.A.L.E saves progress and lets you resume from the same conversation. Ask Chat for only the listings without a website, combine conditions such as a listed phone number, or show all results again. Choose **Prepare message** to review a website inquiry and confirm sending it to the eligible recipients.
 
-The Windows installer is **341.0 MB** and includes Chat and browser runtimes.
+The Windows installer is **339.8 MB** and includes Chat and browser runtimes.
 First launch downloads **four Core model files, about 4.56 GB**, with per-file
 progress. No separate Ollama installation is needed.
 
@@ -20,7 +20,7 @@ The optional coding setup downloads **SC117 Qwen4-35B-A3B** with 35.2 GB of mode
 
 ## Install
 
-1. Run **C.A.L.E_0.24.244_x64-setup.exe**.
+1. Run **C.A.L.E_0.24.245_x64-setup.exe**.
 2. Open **C.A.L.E** and let the local AI setup finish.
 3. Start working in Chat. Add other features whenever you want them.
 
@@ -37,7 +37,7 @@ ready, then let C.A.L.E save and close; open it again to finish installing.
 
 C.A.L.E is free to use. Every feature is available without a donation.
 
-Version **0.24.244** | Build source: `d9762574fab64270b62087e4b404e62c6d23f7dc` | [Release history](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases)
+Version **0.24.245** | Build source: `d126c2adcd98f416513a4a4d7ba0afe6ca091486` | [Release history](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases)
 
 ## Made with C.A.L.E
 
