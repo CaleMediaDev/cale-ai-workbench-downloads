@@ -6,7 +6,9 @@ The full AI workbench. Start with Chat and add features when you need them.
 
 **[Download C.A.L.E for Windows x64](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.245/C.A.L.E_0.24.245_x64-setup.exe)** | [Release notes and checksums](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/tag/rust-v0.24.245)
 
-**[Download the 0.24.251 Windows x64 portable preview](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/portable-v0.24.251/CALE-0.24.251-Windows-x64.zip)** | [Preview notes and checksums](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/tag/portable-v0.24.251)
+**[Download the 0.24.254 Windows x64 portable preview](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/portable-v0.24.254/CALE-0.24.254-Windows-x64.zip)** | [Preview notes and checksums](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/tag/portable-v0.24.254)
+
+Open **3D Studio** and choose **Quick** to test a shape, **Studio** for the original texture workflow or **Fine** for a denser mesh. Inspect the surface in **Clay** or **Wire**. For generated STL and 3MF exports, enter the longest side in millimeters. New standard reconstructions filter tiny detached fragments.
 
 Open **Images** and choose **Balanced** for 14-step local SSD-1B renders. Choose **Quality** for the original workflow or **Fast preview** for quick drafts. Balanced and 1024 px output need the optional SSD-1B model and an NVIDIA GPU with at least 8 GB of VRAM. Click the image for a larger view, or use **Shuffle** to try a different seed.
 
