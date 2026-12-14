@@ -6,9 +6,11 @@ The full AI workbench. Start with Chat and add features when you need them.
 
 **[Download C.A.L.E for Windows x64](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.245/C.A.L.E_0.24.245_x64-setup.exe)** | [Release notes and checksums](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/tag/rust-v0.24.245)
 
-**[Download the 0.24.248 Windows x64 portable preview](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/portable-v0.24.248/CALE-0.24.248-Windows-x64.zip)** | [Preview notes and checksums](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/tag/portable-v0.24.248)
+**[Download the 0.24.251 Windows x64 portable preview](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/portable-v0.24.251/CALE-0.24.251-Windows-x64.zip)** | [Preview notes and checksums](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/tag/portable-v0.24.251)
 
-The portable preview adds Natural, Dynamic and Exact motion controls to Video Studio. Select a recent clip and click **Reuse** to copy its seed. Clear the seed for a fresh variation. Short video estimates now use your recent matching renders. Close C.A.L.E, extract the full ZIP and run `cale-workbench-next.exe`. It uses your existing profile. Keep your previous folder for rollback. The stable installer and automatic update channel remain unchanged.
+Open **Images** and choose **Balanced** for 14-step local SSD-1B renders. Choose **Quality** for the original workflow or **Fast preview** for quick drafts. Balanced and 1024 px output need the optional SSD-1B model and an NVIDIA GPU with at least 8 GB of VRAM. Click the image for a larger view, or use **Shuffle** to try a different seed.
+
+Close C.A.L.E, extract the full ZIP and run `cale-workbench-next.exe`. It uses your existing profile. Keep your previous folder for rollback. The stable installer and automatic update channel remain unchanged.
 
 C.A.L.E starts with Chat, saved conversations, local AI, project tools and browser
 automation. Images, Video, Music, 3D, Android and Home/device tools are available
