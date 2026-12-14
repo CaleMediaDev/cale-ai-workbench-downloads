@@ -6,7 +6,11 @@ The full AI workbench. Start with Chat and add features when you need them.
 
 **[Download C.A.L.E for Windows x64](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.245/C.A.L.E_0.24.245_x64-setup.exe)** | [Release notes and checksums](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/tag/rust-v0.24.245)
 
-**[Download the 0.24.254 Windows x64 portable preview](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/portable-v0.24.254/CALE-0.24.254-Windows-x64.zip)** | [Preview notes and checksums](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/tag/portable-v0.24.254)
+**[Download the 0.24.255 Windows x64 portable preview](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/portable-v0.24.255/CALE-0.24.255-Windows-x64.zip)** | [Preview notes and checksums](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/tag/portable-v0.24.255)
+
+Click **Voice chat** in Chat to speak, hear a reply and continue hands-free. Use **Voice options** to test Windows speech without opening the microphone, dictate a draft, or read a saved reply aloud. Say “Stop voice” while listening or click **Stop** at any time. Windows English speech recognition and a default microphone are required. Chat uses your existing AI settings.
+
+Try “Open the lawn care subreddit and read the top posts,” then “Read the comments on the second post.” Reddit access depends on what loads in the Workbench browser. Say “Make me a lawn care website” to start a new local project.
 
 Open **3D Studio** and choose **Quick** to test a shape, **Studio** for the original texture workflow or **Fine** for a denser mesh. Inspect the surface in **Clay** or **Wire**. For generated STL and 3MF exports, enter the longest side in millimeters. New standard reconstructions filter tiny detached fragments.
 
