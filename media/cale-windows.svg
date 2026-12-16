@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="312" viewBox="0 0 1120 312">
+<title>C.A.L.E — Download the Windows x64 installer</title>
+<defs>
+<linearGradient id="ink"><stop stop-color="#080e20"/><stop offset="1" stop-color="#151638"/></linearGradient>
+<linearGradient id="light"><stop stop-color="#5c85ff" stop-opacity="0"/><stop offset=".34" stop-color="#49eedf"/><stop offset=".69" stop-color="#789bff"/><stop offset="1" stop-color="#db8bff"/></linearGradient>
+<clipPath id="frame"><rect width="1120" height="312" rx="24"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1120" height="312" fill="url(#ink)"/>
+<g fill="none" stroke="url(#light)" stroke-width="1.6"><path d="M410 210 C610 340 650 -185 810 107 S1040 270 1190 45"/>
+<path d="M410 212 C610 335 650 -175 810 110 S1040 260 1190 50"/>
+<path d="M410 214 C610 330 650 -165 810 113 S1040 250 1190 55"/>
+<path d="M410 216 C610 325 650 -155 810 116 S1040 240 1190 60"/>
+<path d="M410 218 C610 320 650 -145 810 119 S1040 230 1190 65"/>
+<path d="M410 220 C610 315 650 -135 810 122 S1040 220 1190 70"/>
+<path d="M410 222 C610 310 650 -125 810 125 S1040 210 1190 75"/>
+<path d="M410 224 C610 305 650 -115 810 128 S1040 200 1190 80"/>
+<path d="M410 226 C610 300 650 -105 810 131 S1040 190 1190 85"/>
+<path d="M410 228 C610 295 650 -95 810 134 S1040 180 1190 90"/>
+<path d="M410 230 C610 290 650 -85 810 137 S1040 170 1190 95"/>
+<path d="M410 232 C610 285 650 -75 810 140 S1040 160 1190 100"/>
+<path d="M410 234 C610 280 650 -65 810 143 S1040 150 1190 105"/>
+<path d="M410 236 C610 275 650 -55 810 146 S1040 140 1190 110"/>
+<path d="M410 238 C610 270 650 -45 810 149 S1040 130 1190 115"/>
+<path d="M410 240 C610 265 650 -35 810 152 S1040 120 1190 120"/>
+<path d="M410 242 C610 260 650 -25 810 155 S1040 110 1190 125"/>
+<path d="M410 244 C610 255 650 -15 810 158 S1040 100 1190 130"/>
+<path d="M410 246 C610 250 650 -5 810 161 S1040 90 1190 135"/>
+<path d="M410 248 C610 245 650 5 810 164 S1040 80 1190 140"/>
+<path d="M410 250 C610 240 650 15 810 167 S1040 70 1190 145"/>
+<path d="M410 252 C610 235 650 25 810 170 S1040 60 1190 150"/>
+<path d="M410 254 C610 230 650 35 810 173 S1040 50 1190 155"/>
+<path d="M410 256 C610 225 650 45 810 176 S1040 40 1190 160"/>
+<path d="M410 258 C610 220 650 55 810 179 S1040 30 1190 165"/>
+<path d="M410 260 C610 215 650 65 810 182 S1040 20 1190 170"/>
+<path d="M410 262 C610 210 650 75 810 185 S1040 10 1190 175"/>
+<path d="M410 264 C610 205 650 85 810 188 S1040 0 1190 180"/>
+<path d="M410 266 C610 200 650 95 810 191 S1040 -10 1190 185"/>
+<path d="M410 268 C610 195 650 105 810 194 S1040 -20 1190 190"/>
+<path d="M410 270 C610 190 650 115 810 197 S1040 -30 1190 195"/>
+<path d="M410 272 C610 185 650 125 810 200 S1040 -40 1190 200"/>
+<path d="M410 274 C610 180 650 135 810 203 S1040 -50 1190 205"/>
+<path d="M410 276 C610 175 650 145 810 206 S1040 -60 1190 210"/>
+<path d="M410 278 C610 170 650 155 810 209 S1040 -70 1190 215"/>
+<path d="M410 280 C610 165 650 165 810 212 S1040 -80 1190 220"/>
+<path d="M410 282 C610 160 650 175 810 215 S1040 -90 1190 225"/>
+<path d="M410 284 C610 155 650 185 810 218 S1040 -100 1190 230"/></g>
+<g font-family="Segoe UI,Arial,sans-serif" font-weight="700">
+<text x="50" y="54" font-size="17" letter-spacing="4" fill="#78ecdf">CALE MEDIA</text>
+<text x="45" y="145" font-size="94" fill="#f6f8ff">C.A.L.E</text>
+<text x="50" y="187" font-size="26" font-weight="400" fill="#d4ddfa">Your local AI workbench</text>
+<rect x="50" y="218" width="370" height="60" rx="12" fill="#79f4de"/>
+<path d="M84 234v19m-9-9 9 9 9-9m-21 12v5h24v-5" stroke="#08152a" stroke-width="3" fill="none"/>
+<text x="112" y="256" fill="#08152a" font-size="21">Download for Windows x64</text>
+</g></g></svg>

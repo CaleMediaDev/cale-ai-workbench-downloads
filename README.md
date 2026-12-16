@@ -1,12 +1,64 @@
-<img src="docs/stills/cale-mark.webp" width="64" alt="Cale Media">
+[![C.A.L.E • Download the stable Windows x64 installer](media/cale-windows.svg)](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.245/C.A.L.E_0.24.245_x64-setup.exe)
 
-# C.A.L.E
+# C.A.L.E AI Workbench
 
-The full AI workbench. Start with Chat and add features when you need them.
+Chat with a local AI, build websites, or turn a prompt into a short film on your Windows PC. C.A.L.E is free. Start with Chat and install the creative tools you want later.
 
-**[Download C.A.L.E for Windows x64](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.245/C.A.L.E_0.24.245_x64-setup.exe)** | [Release notes and checksums](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/tag/rust-v0.24.245)
+## Install on Windows
 
-**[Download the 0.24.255 Windows x64 portable preview](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/portable-v0.24.255/CALE-0.24.255-Windows-x64.zip)** | [Preview notes and checksums](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/tag/portable-v0.24.255)
+**[Download the Windows x64 installer](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/rust-v0.24.245/C.A.L.E_0.24.245_x64-setup.exe)** · Stable 0.24.245 · 339.8 MB · [Release notes and checksums](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/tag/rust-v0.24.245)
+
+1. **Run** `C.A.L.E_0.24.245_x64-setup.exe` from your Downloads folder and follow the installer.
+2. **Open C.A.L.E** and stay online while it downloads four local AI files **(4.56 GB total)**. You can follow each download on screen. No separate Ollama setup is needed.
+3. **Open Chat** and try *“Write a short welcome message for my new website.”*
+
+Basic Chat works on CPU. C.A.L.E may also download graphics support for compatible hardware. You can skip the 35B coding model and all studio downloads to get started.
+
+## What will you make?
+
+| Try this | Where to start |
+| --- | --- |
+| Find local businesses | Ask Chat to *“Find plumbers across Michigan.”* Then ask *“Show only businesses without websites.”* Export the results to Excel. |
+| Build a website | Open a project in Chat and describe the site. With the coding model set up, you can preview the first page as files are saved. |
+| Make a short film | Open Video to install the studio tools. Describe the scene and soundtrack, then export an MP4. |
+| Explore other tools | Open Images, Music, 3D, Android or Home to see the requirements and download size before choosing **Install**. |
+
+## Setup and updates
+
+<details>
+<summary><strong>How much more will C.A.L.E download?</strong></summary>
+
+Chat stays available while optional components install.
+
+| Component | Additional download |
+| --- | --- |
+| NVIDIA acceleration | About 916.7 MB |
+| Vulkan acceleration for compatible AMD or Intel graphics | About 39.1 MB |
+| SC117 Qwen4-35B-A3B coding model | 35.2 GB of weights plus the matching llama.cpp runtime |
+
+C.A.L.E checks available GPU memory, RAM and Windows commit headroom before running the coding model. It can use a compatible GPU, split the work between GPU and RAM, or use the CPU. The tested CPU configuration needed 26 GiB of free physical RAM and 14 GiB of commit headroom. See the [stable release notes](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/tag/rust-v0.24.245) for tested hardware.
+
+</details>
+
+<details>
+<summary><strong>How do I update an existing installation?</strong></summary>
+
+Choose **Check for updates** beside the version number. Download the update, let C.A.L.E save and close, then reopen it to finish. You can change automatic update checks in Settings.
+
+[Release history](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases) · Stable build source `d126c2adcd98f416513a4a4d7ba0afe6ca091486`
+
+</details>
+
+<details>
+<summary><strong>Try the portable preview · 0.24.255 · Voice chat, Images and 3D</strong></summary>
+
+The preview is optional and uses your existing profile. Keep your previous folder for rollback. The stable update channel is unchanged.
+
+1. Close C.A.L.E and [download the Windows x64 preview ZIP](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/download/portable-v0.24.255/CALE-0.24.255-Windows-x64.zip).
+2. Right-click the ZIP, choose **Extract All**, and open the extracted folder.
+3. Run `cale-workbench-next.exe` from that folder.
+
+[Preview notes and checksums](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases/tag/portable-v0.24.255)
 
 Click **Voice chat** in Chat to speak, hear a reply and continue hands-free. Use **Voice options** to test Windows speech without opening the microphone, dictate a draft, or read a saved reply aloud. Say “Stop voice” while listening or click **Stop** at any time. Windows English speech recognition and a default microphone are required. Chat uses your existing AI settings.
 
@@ -16,40 +68,7 @@ Open **3D Studio** and choose **Quick** to test a shape, **Studio** for the orig
 
 Open **Images** and choose **Balanced** for 14-step local SSD-1B renders. Choose **Quality** for the original workflow or **Fast preview** for quick drafts. Balanced and 1024 px output need the optional SSD-1B model and an NVIDIA GPU with at least 8 GB of VRAM. Click the image for a larger view, or use **Shuffle** to try a different seed.
 
-Close C.A.L.E, extract the full ZIP and run `cale-workbench-next.exe`. It uses your existing profile. Keep your previous folder for rollback. The stable installer and automatic update channel remain unchanged.
-
-C.A.L.E starts with Chat, saved conversations, local AI, project tools and browser
-automation. Images, Video, Music, 3D, Android and Home/device tools are available
-in the same app. Choose **Install** on a feature page to add its components.
-
-Ask Chat to find local businesses on Google Maps and save the results as an Excel file. For a statewide search, try **Find plumbers across Michigan**. C.A.L.E saves progress and lets you resume from the same conversation. Ask Chat for only the listings without a website, combine conditions such as a listed phone number, or show all results again. Choose **Prepare message** to review a website inquiry and confirm sending it to the eligible recipients.
-
-The Windows installer is **339.8 MB** and includes Chat and browser runtimes.
-First launch downloads **four Core model files, about 4.56 GB**, with per-file
-progress. No separate Ollama installation is needed.
-
-The optional coding setup downloads **SC117 Qwen4-35B-A3B** with 35.2 GB of model weights plus the matching llama.cpp runtime. You can download the model on any supported Windows x64 PC with enough free disk space. C.A.L.E checks the hardware when you try to run the model.
-
-## Install
-
-1. Run **C.A.L.E_0.24.245_x64-setup.exe**.
-2. Open **C.A.L.E** and let the local AI setup finish.
-3. Start working in Chat. Add other features whenever you want them.
-
-Each optional feature shows its download size and requirements before setup.
-Chat stays available while additional components install. C.A.L.E checks your PC
-and automatically prepares compatible graphics acceleration. NVIDIA setup adds
-about **916.7 MB**; Vulkan setup for compatible AMD or Intel graphics adds about
-**39.1 MB**. Basic Chat can use the CPU when acceleration is unavailable.
-C.A.L.E checks the free GPU memory, RAM and Windows commit headroom on your PC. It can place the full 35B on a compatible GPU when it fits, divide the work between GPU and RAM, or use the CPU. There is no fixed upper VRAM limit. A new GPU configuration must pass a local model build and an offline browser check. The measured CPU configuration needs 26 GiB free physical RAM and 14 GiB commit headroom. See the release notes for the tested hardware. Chat shows saved project files as a build progresses. When the first web page arrives, its preview opens in the conversation and updates as files change.
-
-Use **Check for updates** beside the version number. Automatic update checks can
-be switched on or off in Settings. Download an available update when you are
-ready, then let C.A.L.E save and close; open it again to finish installing.
-
-C.A.L.E is free to use. Every feature is available without a donation.
-
-Version **0.24.245** | Build source: `d126c2adcd98f416513a4a4d7ba0afe6ca091486` | [Release history](https://github.com/CaleMediaDev/cale-ai-workbench-downloads/releases)
+</details>
 
 ## Made with C.A.L.E
 
